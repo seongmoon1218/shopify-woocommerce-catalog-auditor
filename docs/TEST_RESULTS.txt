@@ -1,0 +1,133 @@
+Shopify & WooCommerce Catalog Auditor — TEST RESULTS
+Date: 2026-12-27 07:16 UTC (Asia/Seoul 2026-12-27 16:16)
+Node: v22.12.0 · npm: 10.9.0
+Command: npm test (node --test --test-reporter=spec "test/*.test.js")
+
+======================================================================
+1) STABILITY — 3 consecutive full runs
+======================================================================
+run 1: # tests 79 # pass 79 # fail 0 # duration_ms 2414.639118 
+run 2: # tests 79 # pass 79 # fail 0 # duration_ms 2456.705057 
+run 3: # tests 79 # pass 79 # fail 0 # duration_ms 2410.087974 
+
+======================================================================
+2) FULL SPEC OUTPUT (final run)
+======================================================================
+✔ required Apify Store project files exist (1.740561ms)
+✔ actor.json is a valid Actor definition wired to input, dataset and output schemas (0.23508ms)
+✔ output_schema.json declares dataset + summary, each property typed string with a template (0.22094ms)
+✔ input schema prefill is real working store URLs (never helloWorld) and defaults match the code (0.79202ms)
+✔ dataset schema is draft-07, covers every record field and defines valid views (4.297063ms)
+✔ sample output demonstrates every audit status, scoring, issues and change detection (2.365052ms)
+✔ live output contains real Shopify and WooCommerce runs (0.26319ms)
+✔ pricing constants and main.js implement the documented pay-per-event design (0.24371ms)
+✔ normalizeStoreBase accepts bare domains, homepages and store folders (1.183751ms)
+✔ audits a good Shopify store: pagination, score, storefront and sample product page (55.08265ms)
+✔ maxProductsPerStore caps the catalog and marks it truncated (13.430169ms)
+✔ audits a problem Shopify store and reports every catalog and storefront issue (7.524475ms)
+✔ audits a WooCommerce store via the Store API and reads alt text from the feed (15.587471ms)
+✔ detects WooCommerce through the ?rest_route= fallback when pretty permalinks are off (11.285148ms)
+✔ non-ecommerce sites and empty catalogs are not_supported and never chargeable (5.057044ms)
+✔ robots.txt disallow skips the store (free) and respectRobotsTxt=false overrides it (11.781568ms)
+✔ timeouts, SSRF blocks and redirect-to-metadata become free error records (908.13137ms)
+✔ change tracking stores a baseline, then reports new/removed/price/stock changes (8.584966ms)
+✔ a failing state store never fails the audit (warning only) (12.709319ms)
+✔ auditStores honours maxConcurrency (424.742174ms)
+✔ auditStores stops scheduling once onResult returns true (charge limit reached) (8.905546ms)
+✔ DEFAULT_AUDIT_OPTIONS exposes safe defaults (0.13759ms)
+✔ stateKeyFor is deterministic and depends on the store URL (0.81727ms)
+✔ buildSnapshot stores compact product and variant state (0.485881ms)
+✔ first run is a baseline with no changes (0.51144ms)
+✔ diffSnapshots reports new, removed, price and stock changes (0.25193ms)
+✔ removed products are omitted when either snapshot is truncated (0.484741ms)
+✔ change lists are capped while counts keep the true totals (0.18523ms)
+✔ disabledChanges returns a neutral disabled object (0.10944ms)
+✔ normalizeInput accepts Apify requestListSources objects and plain strings, deduping stores (1.20475ms)
+✔ normalizeInput reports invalid entries as errors without dropping valid ones (0.20727ms)
+✔ normalizeInput accepts the stores/startUrls aliases, strings and comma/newline separated values (0.28777ms)
+✔ normalizeInput clamps numeric options and honours boolean flags (0.15669ms)
+✔ normalizeInput rejects non-array/non-string storeUrls and caps store count (0.07138ms)
+✔ main.js end-to-end: audits stores, writes dataset + SUMMARY + state store, charges one event per audited store (641.303889ms)
+✔ main.js free tier: non-paying users get the first 25 audited stores free, then events are charged (316.956276ms)
+✔ main.js: robots-skipped and SSRF-blocked stores are recorded but never charged (264.410869ms)
+✔ main.js: empty / invalid input exits cleanly with a helpful message and no charges (240.770512ms)
+✔ stripHtmlToText removes tags, scripts and styles and decodes entities (1.06285ms)
+✔ countWords counts latin words and CJK characters (0.29644ms)
+✔ parsePrice handles strings, currency symbols, thousands separators and invalid values (0.13623ms)
+✔ normalizeShopifyProduct maps a variant product to the internal shape (0.73811ms)
+✔ normalizeShopifyProduct flags zero prices, invalid compare-at prices, missing SKU and alt text when present (0.19697ms)
+✔ normalizeWooProduct decodes minor units, alt text, sale prices, categories and variable products (0.35681ms)
+✔ normalizeCatalogItems dispatches by platform and tolerates junk (0.14747ms)
+✔ parseRobotsTxt collects groups, rules and sitemaps (comments and blank lines ignored) (0.923681ms)
+✔ longest match wins and Allow wins ties (0.40581ms)
+✔ specific user-agent group overrides the * group (1.008431ms)
+✔ wildcards, end anchor and empty Disallow are handled (0.1925ms)
+✔ no rules means everything is allowed (0.1139ms)
+✔ catalog paths (products.json query strings, wp-json, rest_route) are matched (0.11469ms)
+✔ computeCatalogMetrics counts Shopify catalog problems (0.768021ms)
+✔ computeCatalogMetrics reads WooCommerce alt text, SKU checkability and duplicates (0.20898ms)
+✔ computeCatalogMetrics detects duplicate SKUs across products (0.21027ms)
+✔ gradeForScore thresholds (0.0784ms)
+✔ severityFor downgrades tiny shares (0.07043ms)
+✔ evaluateStore without storefront scores catalog data quality only (0.804861ms)
+✔ evaluateStore with a healthy storefront only reports NO_HTTPS (http mock) and adds SEO/trust points (0.29716ms)
+✔ evaluateStore reports storefront SEO, policy and structured-data problems (0.20158ms)
+✔ evaluateStore flags incomplete product structured data and product page errors (0.755031ms)
+✔ evaluateStore respects thinDescriptionWords option and empty catalogs (0.56303ms)
+✔ classifyIp blocks loopback, private, link-local, metadata and special IPv4 ranges (0.9728ms)
+✔ classifyIp blocks loopback, ULA, link-local, multicast, documentation and mapped IPv6 (3.410612ms)
+✔ classifyIp allows public IPv4/IPv6 addresses (0.16903ms)
+✔ allowLoopback relaxes only loopback; private and metadata stay blocked (0.11425ms)
+✔ blockedHostnameReason rejects localhost, internal suffixes and metadata hostnames (0.18046ms)
+✔ normalizeTargetUrl enforces http(s), rejects credentials and non-public hostnames (0.535601ms)
+✔ resolveTargetAddresses rejects IP literals, decimal/hex-encoded loopback and any private DNS answer (0.960111ms)
+✔ safe fetcher blocks loopback by default and makes no request to the server (5.588354ms)
+✔ safe fetcher with allowLoopback fetches and blocks redirects to metadata / private addresses and loops (12.180118ms)
+✔ safe fetcher enforces timeout and response size cap (259.064406ms)
+✔ decodeBody honours the charset header and falls back to UTF-8 (0.864951ms)
+✔ extractJsonLd flattens @graph and arrays and counts parse errors (3.352082ms)
+✔ analyzeProductStructuredData detects a complete Product and lists missing fields otherwise (0.698461ms)
+✔ detectPolicyLinks prefers URL-path matches over anchor-text matches (2.254301ms)
+✔ detectPolicyLinks returns nulls when no policy links exist (0.677701ms)
+✔ analyzeHomepage extracts SEO fields, JSON-LD types and noindex (2.058211ms)
+✔ analyzeProductPage counts images missing alt and reads structured data (0.980341ms)
+✔ parseSitemap distinguishes urlset and sitemapindex (0.28781ms)
+ℹ tests 79
+ℹ suites 0
+ℹ pass 79
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2443.164887
+
+======================================================================
+3) APIFY SCHEMA VALIDATION (official actor.json / input / dataset / output schemas)
+======================================================================
+.actor/actor.json vs official actor.json: VALID
+.actor/input_schema.json vs official input.json: VALID
+.actor/dataset_schema.json vs official dataset.json: VALID
+.actor/output_schema.json vs official output.json: VALID
+dataset fields: valid draft-07 JSON Schema
+sample + live records validated against dataset schema: 12 records, errors: 0
+TOTAL schema errors: 0
+
+======================================================================
+4) LIVE SMOKE TEST (real public stores, run via scripts/live-smoke.js)
+======================================================================
+- https://www.allbirds.com | platform=shopify | status=audited | products=329 | variants=3661 | score=92 (A) | issues=8 | auditStatus chargeable=True
+    breakdown={"dataQualityScore": 65.6, "seoScore": 20, "trustScore": 6, "maxPoints": {"dataQuality": 70, "seo": 20, "trust": 10}, "total": 92}
+    price={"currency": "USD", "min": 14, "max": 500, "median": 90, "onSaleProducts": 174, "onSalePercent": 52.9, "outOfStockProducts": 3, "outOfStockPercent": 0.9}
+    top issues: IMAGES_MISSING_ALT(2.5 pts, 41.8%); MISSING_PRIVACY_POLICY(2 pts, -%); MISSING_TERMS_OF_SERVICE(2 pts, -%); MISSING_DESCRIPTION(1 pts, 10.9%); THIN_DESCRIPTION(0.9 pts, 14.9%)
+    sample page ok=True url=https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah structuredData=true missing=[] imgs=91 missingAlt=38
+- https://demo.woostify.com | platform=woocommerce | status=audited | products=12 | variants=22 | score=74 (B) | issues=9 | auditStatus chargeable=True
+    breakdown={"dataQualityScore": 57.8, "seoScore": 15.2, "trustScore": 1, "maxPoints": {"dataQuality": 70, "seo": 20, "trust": 10}, "total": 74}
+    price={"currency": "USD", "min": 27, "max": 140, "median": 79, "onSaleProducts": 0, "onSalePercent": 0, "outOfStockProducts": 4, "outOfStockPercent": 33.3}
+    top issues: IMAGES_MISSING_ALT(6.1 pts, 100%); MISSING_SKU(6.1 pts, 100%); MISSING_REFUND_POLICY(3 pts, -%); MISSING_SHIPPING_POLICY(2 pts, -%); MISSING_PRIVACY_POLICY(2 pts, -%)
+    sample page ok=True url=https://demo.woostify.com/product/sport-sandal/ structuredData=true missing=['price', 'currency', 'brand'] imgs=16 missingAlt=1
+
+======================================================================
+5) ENVIRONMENT LIMITS
+======================================================================
+- Docker build: not executed (no docker binary in this environment). Dockerfile follows the apify/actor-node:22 template used by the previous actors.
+- Live Apify platform run / GitHub push / Console publish: NOT executed (out of scope for this task).

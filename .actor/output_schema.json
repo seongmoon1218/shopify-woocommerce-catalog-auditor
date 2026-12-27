@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Shopify & WooCommerce Catalog Auditor output",
+  "description": "Per-store catalog audit records (default dataset): data quality issues, storefront SEO, policy links, Catalog Health Score and change detection, plus a run summary in the default key-value store (SUMMARY).",
+  "properties": {
+    "dataset": {
+      "title": "Store catalog audit records (dataset)",
+      "description": "One item per store: platform, product count, Catalog Health Score and grade, issues with fixes, storefront SEO, sampled product page structured data and changes since the last run.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items",
+      "type": "string"
+    },
+    "summary": {
+      "title": "Run summary (key-value store: SUMMARY)",
+      "description": "Totals for the run: audited / not supported / skipped / failed counts, charged events and free-tier usage.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY",
+      "type": "string"
+    }
+  }
+}

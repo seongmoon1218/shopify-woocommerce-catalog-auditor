@@ -1,0 +1,1898 @@
+[
+  {
+    "storeUrl": "http://127.0.0.1:36765/shopify",
+    "finalUrl": "http://127.0.0.1:36765/shopify",
+    "domain": "127.0.0.1",
+    "platform": "shopify",
+    "currency": "USD",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": 4,
+    "pagesFetched": 2,
+    "productCount": 300,
+    "variantCount": 600,
+    "productsTruncated": false,
+    "catalogScore": 98,
+    "catalogGrade": "A",
+    "scoreBreakdown": {
+      "dataQualityScore": 70,
+      "seoScore": 17.6,
+      "trustScore": 10,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 98
+    },
+    "priceSummary": {
+      "currency": "USD",
+      "min": 50,
+      "max": 55,
+      "median": 52.5,
+      "onSaleProducts": 60,
+      "onSalePercent": 20,
+      "outOfStockProducts": 30,
+      "outOfStockPercent": 10
+    },
+    "metrics": {
+      "productCount": 300,
+      "variantCount": 600,
+      "missingDescription": 0,
+      "thinDescription": 0,
+      "missingImages": 0,
+      "singleImage": 0,
+      "altText": {
+        "known": false,
+        "source": "none",
+        "productsChecked": 0,
+        "productsMissingAlt": 0,
+        "imagesMissingAlt": 0
+      },
+      "skuCheckableProducts": 300,
+      "missingSku": 0,
+      "duplicateSkuProducts": 0,
+      "duplicateSkuGroups": 0,
+      "zeroPrice": 0,
+      "invalidCompareAt": 0,
+      "duplicateTitleGroups": 0,
+      "duplicateTitleProducts": 0,
+      "missingCategory": 0,
+      "titleTooLong": 0,
+      "onSaleProducts": 60,
+      "outOfStockProducts": 30,
+      "priceMin": 50,
+      "priceMax": 55,
+      "priceMedian": 52.5,
+      "categories": 0,
+      "vendors": 1,
+      "tagsUsed": 2
+    },
+    "issues": [
+      {
+        "code": "NO_HTTPS",
+        "category": "seo",
+        "title": "Store is not served over HTTPS",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2.4,
+        "fix": "Install a TLS certificate and redirect all HTTP traffic to HTTPS.",
+        "detail": null,
+        "rank": 1
+      }
+    ],
+    "topIssues": [
+      {
+        "code": "NO_HTTPS",
+        "category": "seo",
+        "title": "Store is not served over HTTPS",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2.4,
+        "fix": "Install a TLS certificate and redirect all HTTP traffic to HTTPS.",
+        "detail": null,
+        "rank": 1
+      }
+    ],
+    "storefront": {
+      "checked": true,
+      "isHttps": false,
+      "homepageBlockedByRobots": false,
+      "homepage": {
+        "url": "http://127.0.0.1:36765/shopify/",
+        "finalUrl": "http://127.0.0.1:36765/shopify/",
+        "statusCode": 200,
+        "ok": true,
+        "isHttps": false,
+        "responseTimeMs": 1,
+        "contentType": "text/html; charset=utf-8",
+        "title": "Mock Store — Shoes and Apparel Online",
+        "titleLength": 37,
+        "metaDescription": "Shop shoes, apparel and accessories from Mock Store. Free shipping over $50 and easy 30-day returns.",
+        "metaDescriptionLength": 100,
+        "canonical": "http://127.0.0.1:36765/shopify/",
+        "ogImage": "http://127.0.0.1:36765/shopify/og.jpg",
+        "lang": "en",
+        "metaRobots": null,
+        "noindex": false,
+        "h1Count": 1,
+        "viewport": "width=device-width, initial-scale=1",
+        "ogTitle": "Mock Store",
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "Organization"
+        ],
+        "jsonLdParseErrors": 0,
+        "policies": {
+          "refundPolicy": "http://127.0.0.1:36765/shopify/pages/refund-policy",
+          "shippingPolicy": "http://127.0.0.1:36765/shopify/pages/shipping-policy",
+          "privacyPolicy": "http://127.0.0.1:36765/shopify/pages/privacy-policy",
+          "termsOfService": "http://127.0.0.1:36765/shopify/pages/terms-of-service",
+          "contactPage": "http://127.0.0.1:36765/shopify/pages/contact"
+        },
+        "linkCount": 5
+      },
+      "homepageError": null,
+      "robotsTxt": {
+        "url": "http://127.0.0.1:36765/robots.txt",
+        "exists": false,
+        "statusCode": 404,
+        "sitemaps": [],
+        "allowsHomepage": true,
+        "matchedRule": null,
+        "allowsCatalog": true
+      },
+      "sitemap": {
+        "url": "http://127.0.0.1:36765/shopify/sitemap.xml",
+        "exists": true,
+        "statusCode": 200,
+        "type": "urlset",
+        "urlCount": 3,
+        "childSitemapCount": 0
+      },
+      "policies": {
+        "refundPolicy": "http://127.0.0.1:36765/shopify/pages/refund-policy",
+        "shippingPolicy": "http://127.0.0.1:36765/shopify/pages/shipping-policy",
+        "privacyPolicy": "http://127.0.0.1:36765/shopify/pages/privacy-policy",
+        "termsOfService": "http://127.0.0.1:36765/shopify/pages/terms-of-service",
+        "contactPage": "http://127.0.0.1:36765/shopify/pages/contact"
+      }
+    },
+    "sampleProductPages": [
+      {
+        "url": "http://127.0.0.1:36765/shopify/products/product-1",
+        "finalUrl": "http://127.0.0.1:36765/shopify/products/product-1",
+        "ok": true,
+        "skipped": null,
+        "statusCode": 200,
+        "isHttps": false,
+        "responseTimeMs": 1,
+        "error": null,
+        "title": "Mock Product 1 | Mock Store",
+        "titleLength": 27,
+        "metaDescription": "Mock Product 1 from Mock Store — free shipping over $50 and 30-day returns.",
+        "metaDescriptionLength": 75,
+        "canonical": "http://127.0.0.1:36765/shopify/products/product-1",
+        "ogImage": null,
+        "lang": "en",
+        "metaRobots": null,
+        "noindex": false,
+        "h1Count": 1,
+        "wordCount": 53,
+        "jsonLdCount": 2,
+        "jsonLdTypes": [
+          "Product",
+          "Offer"
+        ],
+        "jsonLdParseErrors": 0,
+        "structuredData": {
+          "found": true,
+          "count": 1,
+          "fields": {
+            "name": true,
+            "image": true,
+            "offers": true,
+            "price": true,
+            "currency": true,
+            "availability": true,
+            "identifier": true,
+            "brand": true
+          },
+          "missingFields": []
+        },
+        "imagesCount": 2,
+        "imagesMissingAlt": 0
+      }
+    ],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "Shopify store · 300 products · Catalog Health 98/100 (A) · Top issues: Store is not served over HTTPS",
+    "warnings": [
+      {
+        "code": "ROBOTS_TXT_MISSING",
+        "severity": "low",
+        "message": "No robots.txt found at the origin root."
+      }
+    ],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T07:16:25.636Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://127.0.0.1:36765/shopify-bad",
+    "finalUrl": "http://127.0.0.1:36765/shopify-bad",
+    "domain": "127.0.0.1",
+    "platform": "shopify",
+    "currency": "USD",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": 1,
+    "pagesFetched": 1,
+    "productCount": 6,
+    "variantCount": 6,
+    "productsTruncated": false,
+    "catalogScore": 61,
+    "catalogGrade": "C",
+    "scoreBreakdown": {
+      "dataQualityScore": 54.2,
+      "seoScore": 6.9,
+      "trustScore": 0,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 61
+    },
+    "priceSummary": {
+      "currency": "USD",
+      "min": 0,
+      "max": 50,
+      "median": 45,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 0,
+      "outOfStockPercent": 0
+    },
+    "metrics": {
+      "productCount": 6,
+      "variantCount": 6,
+      "missingDescription": 1,
+      "thinDescription": 1,
+      "missingImages": 1,
+      "singleImage": 2,
+      "altText": {
+        "known": false,
+        "source": "none",
+        "productsChecked": 0,
+        "productsMissingAlt": 0,
+        "imagesMissingAlt": 0
+      },
+      "skuCheckableProducts": 6,
+      "missingSku": 1,
+      "duplicateSkuProducts": 0,
+      "duplicateSkuGroups": 0,
+      "zeroPrice": 1,
+      "invalidCompareAt": 1,
+      "duplicateTitleGroups": 1,
+      "duplicateTitleProducts": 2,
+      "missingCategory": 1,
+      "titleTooLong": 1,
+      "onSaleProducts": 0,
+      "outOfStockProducts": 0,
+      "priceMin": 0,
+      "priceMax": 50,
+      "priceMedian": 45,
+      "categories": 0,
+      "vendors": 1,
+      "tagsUsed": 1
+    },
+    "issues": [
+      {
+        "code": "IMAGES_MISSING_ALT",
+        "category": "catalog",
+        "title": "Product images without alt text",
+        "severity": "medium",
+        "affectedProducts": null,
+        "sharePercent": 100,
+        "impact": 6.1,
+        "fix": "Fill the alt text of every product image with a short descriptive phrase (what the product is, colour, variant). It helps image search and accessibility.",
+        "detail": "Sampled product pages: 2 of 2 <img> tags have empty alt text (1 page(s) sampled).",
+        "rank": 1
+      },
+      {
+        "code": "MISSING_REFUND_POLICY",
+        "category": "trust",
+        "title": "Refund / return policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 3,
+        "fix": "Publish a refund policy and link it in the footer (required by payment providers and marketplaces).",
+        "detail": null,
+        "rank": 2
+      },
+      {
+        "code": "NO_PRODUCT_STRUCTURED_DATA",
+        "category": "seo",
+        "title": "Sampled product page has no Product structured data",
+        "severity": "medium",
+        "affectedProducts": null,
+        "impact": 2.9,
+        "fix": "Add schema.org Product JSON-LD (name, image, offers with price/priceCurrency/availability, sku or gtin, brand) to product templates. Most themes/apps can output it automatically.",
+        "detail": "1 of 1 sampled product pages have no schema.org Product JSON-LD.",
+        "rank": 3
+      },
+      {
+        "code": "NO_HTTPS",
+        "category": "seo",
+        "title": "Store is not served over HTTPS",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2.4,
+        "fix": "Install a TLS certificate and redirect all HTTP traffic to HTTPS.",
+        "detail": null,
+        "rank": 4
+      },
+      {
+        "code": "MISSING_SHIPPING_POLICY",
+        "category": "trust",
+        "title": "Shipping policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a shipping/delivery policy with costs and times and link it in the footer.",
+        "detail": null,
+        "rank": 5
+      },
+      {
+        "code": "MISSING_PRIVACY_POLICY",
+        "category": "trust",
+        "title": "Privacy policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a privacy policy and link it from the footer (required by GDPR/CCPA and ad platforms).",
+        "detail": null,
+        "rank": 6
+      },
+      {
+        "code": "MISSING_TERMS_OF_SERVICE",
+        "category": "trust",
+        "title": "Terms of service link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish terms of service and link them in the footer.",
+        "detail": null,
+        "rank": 7
+      },
+      {
+        "code": "MISSING_TITLE",
+        "category": "seo",
+        "title": "Homepage has no title tag",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.8,
+        "fix": "Add a unique <title> to the homepage (brand + main product category + benefit).",
+        "detail": null,
+        "rank": 8
+      },
+      {
+        "code": "MISSING_META_DESCRIPTION",
+        "category": "seo",
+        "title": "Homepage has no meta description",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.8,
+        "fix": "Add a 50–160 character meta description that mentions what the store sells and a reason to click.",
+        "detail": null,
+        "rank": 9
+      },
+      {
+        "code": "MISSING_SITEMAP",
+        "category": "seo",
+        "title": "No XML sitemap found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.8,
+        "fix": "Publish /sitemap.xml and declare it in robots.txt so search engines discover new products.",
+        "detail": "Sitemap returned HTTP 404.",
+        "rank": 10
+      },
+      {
+        "code": "MISSING_DESCRIPTION",
+        "category": "catalog",
+        "title": "Missing product description",
+        "severity": "high",
+        "affectedProducts": 1,
+        "sharePercent": 16.7,
+        "impact": 1.5,
+        "fix": "Write a unique description for each product (at least a short paragraph explaining what it is, who it is for and key specs). Empty descriptions hurt search rankings and conversions.",
+        "detail": "1 of 6 products have an empty description.",
+        "rank": 11
+      },
+      {
+        "code": "MISSING_IMAGES",
+        "category": "catalog",
+        "title": "Products with no image",
+        "severity": "high",
+        "affectedProducts": 1,
+        "sharePercent": 16.7,
+        "impact": 1.5,
+        "fix": "Add at least one clear product photo to every product; products without images rarely get clicks or ads approval.",
+        "detail": "1 of 6 products have no image.",
+        "rank": 12
+      },
+      {
+        "code": "DUPLICATE_TITLE",
+        "category": "catalog",
+        "title": "Duplicate product titles",
+        "severity": "medium",
+        "affectedProducts": 2,
+        "sharePercent": 33.3,
+        "impact": 1.3,
+        "fix": "Make product titles unique (add variant, model or colour) so pages do not compete with each other in search.",
+        "detail": "1 title(s) are shared by 2 products.",
+        "rank": 13
+      },
+      {
+        "code": "MISSING_CANONICAL",
+        "category": "seo",
+        "title": "Homepage has no canonical link",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.2,
+        "fix": "Add <link rel=\"canonical\"> to the homepage to consolidate duplicate URLs.",
+        "detail": null,
+        "rank": 14
+      },
+      {
+        "code": "MISSING_OG_IMAGE",
+        "category": "seo",
+        "title": "Homepage has no Open Graph image",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.2,
+        "fix": "Add og:image (1200×630) so shared links on social and chat apps show a preview image.",
+        "detail": null,
+        "rank": 15
+      },
+      {
+        "code": "THIN_DESCRIPTION",
+        "category": "catalog",
+        "title": "Thin product description",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 16.7,
+        "impact": 1,
+        "fix": "Expand short descriptions to at least the configured word threshold with benefits, materials, sizing and use cases.",
+        "detail": "1 of 6 products have fewer than 30 words.",
+        "rank": 16
+      },
+      {
+        "code": "MISSING_SKU",
+        "category": "catalog",
+        "title": "Variants without SKU",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 16.7,
+        "impact": 1,
+        "fix": "Give every variant a unique SKU — required for reliable inventory, marketplaces and product feeds.",
+        "detail": "1 of 6 checkable products have a variant without SKU.",
+        "rank": 17
+      },
+      {
+        "code": "ZERO_PRICE",
+        "category": "catalog",
+        "title": "Products priced at zero",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 16.7,
+        "impact": 1,
+        "fix": "Set a real price (or mark the product as a free gift deliberately). Zero prices block checkout, ads and shopping feeds.",
+        "detail": "1 of 6 products are priced at 0.",
+        "rank": 18
+      },
+      {
+        "code": "SINGLE_IMAGE",
+        "category": "catalog",
+        "title": "Products with only one image",
+        "severity": "low",
+        "affectedProducts": 2,
+        "sharePercent": 33.3,
+        "impact": 1,
+        "fix": "Add 2–5 images per product (front, detail, in-use, scale) to lift conversion rates.",
+        "detail": "2 of 6 products have only one image.",
+        "rank": 19
+      },
+      {
+        "code": "MISSING_CONTACT_PAGE",
+        "category": "trust",
+        "title": "Contact page link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1,
+        "fix": "Link a contact page (email or form) from the homepage/footer for buyer trust and marketplace requirements.",
+        "detail": null,
+        "rank": 20
+      },
+      {
+        "code": "MISSING_CATEGORY",
+        "category": "catalog",
+        "title": "Products without a product type / category",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 16.7,
+        "impact": 0.6,
+        "fix": "Assign a product type (Shopify) or category (WooCommerce) to every product to power collections, filters and feeds.",
+        "detail": "1 of 6 products have no product type.",
+        "rank": 21
+      },
+      {
+        "code": "INVALID_COMPARE_AT_PRICE",
+        "category": "catalog",
+        "title": "Sale price is not lower than the regular price",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 16.7,
+        "impact": 0.5,
+        "fix": "Fix compare-at / sale prices so the sale price is lower than the regular price, otherwise the discount badge is wrong or rejected by feeds.",
+        "detail": "1 of 6 products have a compare-at / sale price that is not lower than the regular price.",
+        "rank": 22
+      },
+      {
+        "code": "TITLE_TOO_LONG",
+        "category": "catalog",
+        "title": "Product titles too long",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 16.7,
+        "impact": 0.3,
+        "fix": "Shorten product titles to about 10–70 characters so they are not truncated in search results and collections.",
+        "detail": "1 of 6 product titles exceed 70 characters.",
+        "rank": 23
+      }
+    ],
+    "topIssues": [
+      {
+        "code": "IMAGES_MISSING_ALT",
+        "category": "catalog",
+        "title": "Product images without alt text",
+        "severity": "medium",
+        "affectedProducts": null,
+        "sharePercent": 100,
+        "impact": 6.1,
+        "fix": "Fill the alt text of every product image with a short descriptive phrase (what the product is, colour, variant). It helps image search and accessibility.",
+        "detail": "Sampled product pages: 2 of 2 <img> tags have empty alt text (1 page(s) sampled).",
+        "rank": 1
+      },
+      {
+        "code": "MISSING_REFUND_POLICY",
+        "category": "trust",
+        "title": "Refund / return policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 3,
+        "fix": "Publish a refund policy and link it in the footer (required by payment providers and marketplaces).",
+        "detail": null,
+        "rank": 2
+      },
+      {
+        "code": "NO_PRODUCT_STRUCTURED_DATA",
+        "category": "seo",
+        "title": "Sampled product page has no Product structured data",
+        "severity": "medium",
+        "affectedProducts": null,
+        "impact": 2.9,
+        "fix": "Add schema.org Product JSON-LD (name, image, offers with price/priceCurrency/availability, sku or gtin, brand) to product templates. Most themes/apps can output it automatically.",
+        "detail": "1 of 1 sampled product pages have no schema.org Product JSON-LD.",
+        "rank": 3
+      },
+      {
+        "code": "NO_HTTPS",
+        "category": "seo",
+        "title": "Store is not served over HTTPS",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2.4,
+        "fix": "Install a TLS certificate and redirect all HTTP traffic to HTTPS.",
+        "detail": null,
+        "rank": 4
+      },
+      {
+        "code": "MISSING_SHIPPING_POLICY",
+        "category": "trust",
+        "title": "Shipping policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a shipping/delivery policy with costs and times and link it in the footer.",
+        "detail": null,
+        "rank": 5
+      },
+      {
+        "code": "MISSING_PRIVACY_POLICY",
+        "category": "trust",
+        "title": "Privacy policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a privacy policy and link it from the footer (required by GDPR/CCPA and ad platforms).",
+        "detail": null,
+        "rank": 6
+      },
+      {
+        "code": "MISSING_TERMS_OF_SERVICE",
+        "category": "trust",
+        "title": "Terms of service link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish terms of service and link them in the footer.",
+        "detail": null,
+        "rank": 7
+      },
+      {
+        "code": "MISSING_TITLE",
+        "category": "seo",
+        "title": "Homepage has no title tag",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.8,
+        "fix": "Add a unique <title> to the homepage (brand + main product category + benefit).",
+        "detail": null,
+        "rank": 8
+      }
+    ],
+    "storefront": {
+      "checked": true,
+      "isHttps": false,
+      "homepageBlockedByRobots": false,
+      "homepage": {
+        "url": "http://127.0.0.1:36765/shopify-bad/",
+        "finalUrl": "http://127.0.0.1:36765/shopify-bad/",
+        "statusCode": 200,
+        "ok": true,
+        "isHttps": false,
+        "responseTimeMs": 0,
+        "contentType": "text/html; charset=utf-8",
+        "title": null,
+        "titleLength": 0,
+        "metaDescription": null,
+        "metaDescriptionLength": 0,
+        "canonical": null,
+        "ogImage": null,
+        "lang": null,
+        "metaRobots": null,
+        "noindex": false,
+        "h1Count": 1,
+        "viewport": null,
+        "ogTitle": null,
+        "jsonLdCount": 0,
+        "jsonLdTypes": [],
+        "jsonLdParseErrors": 0,
+        "policies": {
+          "refundPolicy": null,
+          "shippingPolicy": null,
+          "privacyPolicy": null,
+          "termsOfService": null,
+          "contactPage": null
+        },
+        "linkCount": 1
+      },
+      "homepageError": null,
+      "robotsTxt": {
+        "url": "http://127.0.0.1:36765/robots.txt",
+        "exists": false,
+        "statusCode": 404,
+        "sitemaps": [],
+        "allowsHomepage": true,
+        "matchedRule": null,
+        "allowsCatalog": true
+      },
+      "sitemap": {
+        "url": "http://127.0.0.1:36765/shopify-bad/sitemap.xml",
+        "exists": false,
+        "statusCode": 404,
+        "type": null,
+        "urlCount": 0,
+        "childSitemapCount": 0
+      },
+      "policies": {
+        "refundPolicy": null,
+        "shippingPolicy": null,
+        "privacyPolicy": null,
+        "termsOfService": null,
+        "contactPage": null
+      }
+    },
+    "sampleProductPages": [
+      {
+        "url": "http://127.0.0.1:36765/shopify-bad/products/dup-1",
+        "finalUrl": "http://127.0.0.1:36765/shopify-bad/products/dup-1",
+        "ok": true,
+        "skipped": null,
+        "statusCode": 200,
+        "isHttps": false,
+        "responseTimeMs": 2,
+        "error": null,
+        "title": "Duplicate Title",
+        "titleLength": 15,
+        "metaDescription": null,
+        "metaDescriptionLength": 0,
+        "canonical": null,
+        "ogImage": null,
+        "lang": "en",
+        "metaRobots": null,
+        "noindex": false,
+        "h1Count": 1,
+        "wordCount": 12,
+        "jsonLdCount": 0,
+        "jsonLdTypes": [],
+        "jsonLdParseErrors": 0,
+        "structuredData": {
+          "found": false,
+          "count": 0,
+          "fields": {
+            "name": false,
+            "image": false,
+            "offers": false,
+            "price": false,
+            "currency": false,
+            "availability": false,
+            "identifier": false,
+            "brand": false
+          },
+          "missingFields": [
+            "name",
+            "image",
+            "offers",
+            "price",
+            "currency",
+            "availability",
+            "identifier",
+            "brand"
+          ]
+        },
+        "imagesCount": 2,
+        "imagesMissingAlt": 2
+      }
+    ],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "Shopify store · 6 products · Catalog Health 61/100 (C) · Top issues: Product images without alt text (100%); Refund / return policy link not found; Sampled product page has no Product structured data",
+    "warnings": [
+      {
+        "code": "ROBOTS_TXT_MISSING",
+        "severity": "low",
+        "message": "No robots.txt found at the origin root."
+      }
+    ],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T07:16:25.672Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://127.0.0.1:36765/woo",
+    "finalUrl": "http://127.0.0.1:36765/woo",
+    "domain": "127.0.0.1",
+    "platform": "woocommerce",
+    "currency": "USD",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": 1,
+    "pagesFetched": 1,
+    "productCount": 3,
+    "variantCount": 4,
+    "productsTruncated": false,
+    "catalogScore": 79,
+    "catalogGrade": "B",
+    "scoreBreakdown": {
+      "dataQualityScore": 51.2,
+      "seoScore": 17.6,
+      "trustScore": 10,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 79
+    },
+    "priceSummary": {
+      "currency": "USD",
+      "min": 0,
+      "max": 50,
+      "median": 40,
+      "onSaleProducts": 1,
+      "onSalePercent": 33.3,
+      "outOfStockProducts": 1,
+      "outOfStockPercent": 33.3
+    },
+    "metrics": {
+      "productCount": 3,
+      "variantCount": 4,
+      "missingDescription": 1,
+      "thinDescription": 0,
+      "missingImages": 1,
+      "singleImage": 1,
+      "altText": {
+        "known": true,
+        "source": "catalog",
+        "productsChecked": 2,
+        "productsMissingAlt": 1,
+        "imagesMissingAlt": 1
+      },
+      "skuCheckableProducts": 2,
+      "missingSku": 1,
+      "duplicateSkuProducts": 0,
+      "duplicateSkuGroups": 0,
+      "zeroPrice": 1,
+      "invalidCompareAt": 0,
+      "duplicateTitleGroups": 1,
+      "duplicateTitleProducts": 2,
+      "missingCategory": 1,
+      "titleTooLong": 0,
+      "onSaleProducts": 1,
+      "outOfStockProducts": 1,
+      "priceMin": 0,
+      "priceMax": 50,
+      "priceMedian": 40,
+      "categories": 1,
+      "vendors": 0,
+      "tagsUsed": 1
+    },
+    "issues": [
+      {
+        "code": "MISSING_DESCRIPTION",
+        "category": "catalog",
+        "title": "Missing product description",
+        "severity": "high",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 3,
+        "fix": "Write a unique description for each product (at least a short paragraph explaining what it is, who it is for and key specs). Empty descriptions hurt search rankings and conversions.",
+        "detail": "1 of 3 products have an empty description.",
+        "rank": 1
+      },
+      {
+        "code": "MISSING_IMAGES",
+        "category": "catalog",
+        "title": "Products with no image",
+        "severity": "high",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 3,
+        "fix": "Add at least one clear product photo to every product; products without images rarely get clicks or ads approval.",
+        "detail": "1 of 3 products have no image.",
+        "rank": 2
+      },
+      {
+        "code": "IMAGES_MISSING_ALT",
+        "category": "catalog",
+        "title": "Product images without alt text",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 50,
+        "impact": 3,
+        "fix": "Fill the alt text of every product image with a short descriptive phrase (what the product is, colour, variant). It helps image search and accessibility.",
+        "detail": "1 of 2 checked products have images with empty alt text (1 images).",
+        "rank": 3
+      },
+      {
+        "code": "MISSING_SKU",
+        "category": "catalog",
+        "title": "Variants without SKU",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 50,
+        "impact": 3,
+        "fix": "Give every variant a unique SKU — required for reliable inventory, marketplaces and product feeds.",
+        "detail": "1 of 2 checkable products have a variant without SKU.",
+        "rank": 4
+      },
+      {
+        "code": "DUPLICATE_TITLE",
+        "category": "catalog",
+        "title": "Duplicate product titles",
+        "severity": "medium",
+        "affectedProducts": 2,
+        "sharePercent": 66.7,
+        "impact": 2.5,
+        "fix": "Make product titles unique (add variant, model or colour) so pages do not compete with each other in search.",
+        "detail": "1 title(s) are shared by 2 products.",
+        "rank": 5
+      },
+      {
+        "code": "NO_HTTPS",
+        "category": "seo",
+        "title": "Store is not served over HTTPS",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2.4,
+        "fix": "Install a TLS certificate and redirect all HTTP traffic to HTTPS.",
+        "detail": null,
+        "rank": 6
+      },
+      {
+        "code": "ZERO_PRICE",
+        "category": "catalog",
+        "title": "Products priced at zero",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 2,
+        "fix": "Set a real price (or mark the product as a free gift deliberately). Zero prices block checkout, ads and shopping feeds.",
+        "detail": "1 of 3 products are priced at 0.",
+        "rank": 7
+      },
+      {
+        "code": "MISSING_CATEGORY",
+        "category": "catalog",
+        "title": "Products without a product type / category",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 1.3,
+        "fix": "Assign a product type (Shopify) or category (WooCommerce) to every product to power collections, filters and feeds.",
+        "detail": "1 of 3 products have no category.",
+        "rank": 8
+      },
+      {
+        "code": "SINGLE_IMAGE",
+        "category": "catalog",
+        "title": "Products with only one image",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 1,
+        "fix": "Add 2–5 images per product (front, detail, in-use, scale) to lift conversion rates.",
+        "detail": "1 of 3 products have only one image.",
+        "rank": 9
+      }
+    ],
+    "topIssues": [
+      {
+        "code": "MISSING_DESCRIPTION",
+        "category": "catalog",
+        "title": "Missing product description",
+        "severity": "high",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 3,
+        "fix": "Write a unique description for each product (at least a short paragraph explaining what it is, who it is for and key specs). Empty descriptions hurt search rankings and conversions.",
+        "detail": "1 of 3 products have an empty description.",
+        "rank": 1
+      },
+      {
+        "code": "MISSING_IMAGES",
+        "category": "catalog",
+        "title": "Products with no image",
+        "severity": "high",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 3,
+        "fix": "Add at least one clear product photo to every product; products without images rarely get clicks or ads approval.",
+        "detail": "1 of 3 products have no image.",
+        "rank": 2
+      },
+      {
+        "code": "IMAGES_MISSING_ALT",
+        "category": "catalog",
+        "title": "Product images without alt text",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 50,
+        "impact": 3,
+        "fix": "Fill the alt text of every product image with a short descriptive phrase (what the product is, colour, variant). It helps image search and accessibility.",
+        "detail": "1 of 2 checked products have images with empty alt text (1 images).",
+        "rank": 3
+      },
+      {
+        "code": "MISSING_SKU",
+        "category": "catalog",
+        "title": "Variants without SKU",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 50,
+        "impact": 3,
+        "fix": "Give every variant a unique SKU — required for reliable inventory, marketplaces and product feeds.",
+        "detail": "1 of 2 checkable products have a variant without SKU.",
+        "rank": 4
+      },
+      {
+        "code": "DUPLICATE_TITLE",
+        "category": "catalog",
+        "title": "Duplicate product titles",
+        "severity": "medium",
+        "affectedProducts": 2,
+        "sharePercent": 66.7,
+        "impact": 2.5,
+        "fix": "Make product titles unique (add variant, model or colour) so pages do not compete with each other in search.",
+        "detail": "1 title(s) are shared by 2 products.",
+        "rank": 5
+      },
+      {
+        "code": "NO_HTTPS",
+        "category": "seo",
+        "title": "Store is not served over HTTPS",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2.4,
+        "fix": "Install a TLS certificate and redirect all HTTP traffic to HTTPS.",
+        "detail": null,
+        "rank": 6
+      },
+      {
+        "code": "ZERO_PRICE",
+        "category": "catalog",
+        "title": "Products priced at zero",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 2,
+        "fix": "Set a real price (or mark the product as a free gift deliberately). Zero prices block checkout, ads and shopping feeds.",
+        "detail": "1 of 3 products are priced at 0.",
+        "rank": 7
+      },
+      {
+        "code": "MISSING_CATEGORY",
+        "category": "catalog",
+        "title": "Products without a product type / category",
+        "severity": "medium",
+        "affectedProducts": 1,
+        "sharePercent": 33.3,
+        "impact": 1.3,
+        "fix": "Assign a product type (Shopify) or category (WooCommerce) to every product to power collections, filters and feeds.",
+        "detail": "1 of 3 products have no category.",
+        "rank": 8
+      }
+    ],
+    "storefront": {
+      "checked": true,
+      "isHttps": false,
+      "homepageBlockedByRobots": false,
+      "homepage": {
+        "url": "http://127.0.0.1:36765/woo/",
+        "finalUrl": "http://127.0.0.1:36765/woo/",
+        "statusCode": 200,
+        "ok": true,
+        "isHttps": false,
+        "responseTimeMs": 1,
+        "contentType": "text/html; charset=utf-8",
+        "title": "Mock Store — Shoes and Apparel Online",
+        "titleLength": 37,
+        "metaDescription": "Shop shoes, apparel and accessories from Mock Store. Free shipping over $50 and easy 30-day returns.",
+        "metaDescriptionLength": 100,
+        "canonical": "http://127.0.0.1:36765/woo/",
+        "ogImage": "http://127.0.0.1:36765/woo/og.jpg",
+        "lang": "en",
+        "metaRobots": null,
+        "noindex": false,
+        "h1Count": 1,
+        "viewport": "width=device-width, initial-scale=1",
+        "ogTitle": "Mock Store",
+        "jsonLdCount": 1,
+        "jsonLdTypes": [
+          "Organization"
+        ],
+        "jsonLdParseErrors": 0,
+        "policies": {
+          "refundPolicy": "http://127.0.0.1:36765/woo/pages/refund-policy",
+          "shippingPolicy": "http://127.0.0.1:36765/woo/pages/shipping-policy",
+          "privacyPolicy": "http://127.0.0.1:36765/woo/pages/privacy-policy",
+          "termsOfService": "http://127.0.0.1:36765/woo/pages/terms-of-service",
+          "contactPage": "http://127.0.0.1:36765/woo/pages/contact"
+        },
+        "linkCount": 5
+      },
+      "homepageError": null,
+      "robotsTxt": {
+        "url": "http://127.0.0.1:36765/robots.txt",
+        "exists": false,
+        "statusCode": 404,
+        "sitemaps": [],
+        "allowsHomepage": true,
+        "matchedRule": null,
+        "allowsCatalog": true
+      },
+      "sitemap": {
+        "url": "http://127.0.0.1:36765/woo/sitemap.xml",
+        "exists": true,
+        "statusCode": 200,
+        "type": "urlset",
+        "urlCount": 3,
+        "childSitemapCount": 0
+      },
+      "policies": {
+        "refundPolicy": "http://127.0.0.1:36765/woo/pages/refund-policy",
+        "shippingPolicy": "http://127.0.0.1:36765/woo/pages/shipping-policy",
+        "privacyPolicy": "http://127.0.0.1:36765/woo/pages/privacy-policy",
+        "termsOfService": "http://127.0.0.1:36765/woo/pages/terms-of-service",
+        "contactPage": "http://127.0.0.1:36765/woo/pages/contact"
+      }
+    },
+    "sampleProductPages": [
+      {
+        "url": "http://127.0.0.1:36765/woo/product/woo-shirt/",
+        "finalUrl": "http://127.0.0.1:36765/woo/product/woo-shirt/",
+        "ok": true,
+        "skipped": null,
+        "statusCode": 200,
+        "isHttps": false,
+        "responseTimeMs": 1,
+        "error": null,
+        "title": "Woo Shirt | Mock Store",
+        "titleLength": 22,
+        "metaDescription": "Woo Shirt from Mock Store — free shipping over $50 and 30-day returns.",
+        "metaDescriptionLength": 70,
+        "canonical": "http://127.0.0.1:36765/woo/product/woo-shirt/",
+        "ogImage": null,
+        "lang": "en",
+        "metaRobots": null,
+        "noindex": false,
+        "h1Count": 1,
+        "wordCount": 52,
+        "jsonLdCount": 2,
+        "jsonLdTypes": [
+          "Product",
+          "Offer"
+        ],
+        "jsonLdParseErrors": 0,
+        "structuredData": {
+          "found": true,
+          "count": 1,
+          "fields": {
+            "name": true,
+            "image": true,
+            "offers": true,
+            "price": true,
+            "currency": true,
+            "availability": true,
+            "identifier": true,
+            "brand": true
+          },
+          "missingFields": []
+        },
+        "imagesCount": 2,
+        "imagesMissingAlt": 0
+      }
+    ],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [
+      {
+        "platform": "shopify",
+        "variant": "products-json",
+        "statusCode": 404
+      }
+    ],
+    "catalogHealthSummary": "WooCommerce store · 3 products · Catalog Health 79/100 (B) · Top issues: Missing product description (33.3%); Products with no image (33.3%); Product images without alt text (50%)",
+    "warnings": [
+      {
+        "code": "ROBOTS_TXT_MISSING",
+        "severity": "low",
+        "message": "No robots.txt found at the origin root."
+      }
+    ],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T07:16:25.682Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://127.0.0.1:36765/not-store",
+    "finalUrl": "http://127.0.0.1:36765/not-store",
+    "domain": "127.0.0.1",
+    "platform": null,
+    "currency": null,
+    "auditStatus": "not_supported",
+    "ok": false,
+    "statusCode": 404,
+    "isHttps": false,
+    "responseTimeMs": null,
+    "pagesFetched": 0,
+    "productCount": 0,
+    "variantCount": 0,
+    "productsTruncated": false,
+    "catalogScore": 0,
+    "catalogGrade": "F",
+    "scoreBreakdown": {
+      "dataQualityScore": 0,
+      "seoScore": null,
+      "trustScore": null,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 0
+    },
+    "priceSummary": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "median": null,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 0,
+      "outOfStockPercent": 0
+    },
+    "metrics": null,
+    "issues": [],
+    "topIssues": [],
+    "storefront": null,
+    "sampleProductPages": [],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [
+      {
+        "platform": "shopify",
+        "variant": "products-json",
+        "statusCode": 404
+      },
+      {
+        "platform": "woocommerce",
+        "variant": "store-api",
+        "statusCode": 404
+      },
+      {
+        "platform": "woocommerce",
+        "variant": "rest-route",
+        "statusCode": 404
+      }
+    ],
+    "catalogHealthSummary": "No public Shopify (/products.json) or WooCommerce (Store API) catalog was found.",
+    "warnings": [
+      {
+        "code": "ROBOTS_TXT",
+        "severity": "info",
+        "message": "robots.txt not found"
+      }
+    ],
+    "error": {
+      "code": "NOT_ECOMMERCE_FEED",
+      "message": "No public Shopify (/products.json) or WooCommerce (Store API) catalog was found."
+    },
+    "skipped": false,
+    "skipReason": "NOT_ECOMMERCE_FEED",
+    "chargeable": false,
+    "auditedAt": "2026-12-27T07:16:25.691Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://127.0.0.1:36765/beta",
+    "finalUrl": "http://127.0.0.1:36765/beta",
+    "domain": "127.0.0.1",
+    "platform": null,
+    "currency": null,
+    "auditStatus": "not_supported",
+    "ok": false,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": null,
+    "pagesFetched": 0,
+    "productCount": 0,
+    "variantCount": 0,
+    "productsTruncated": false,
+    "catalogScore": 0,
+    "catalogGrade": "F",
+    "scoreBreakdown": {
+      "dataQualityScore": 0,
+      "seoScore": null,
+      "trustScore": null,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 0
+    },
+    "priceSummary": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "median": null,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 0,
+      "outOfStockPercent": 0
+    },
+    "metrics": null,
+    "issues": [],
+    "topIssues": [],
+    "storefront": null,
+    "sampleProductPages": [],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "The public catalog endpoint returned zero products.",
+    "warnings": [
+      {
+        "code": "ROBOTS_TXT",
+        "severity": "info",
+        "message": "robots.txt not found"
+      }
+    ],
+    "error": {
+      "code": "EMPTY_CATALOG",
+      "message": "The public catalog endpoint returned zero products."
+    },
+    "skipped": false,
+    "skipReason": "EMPTY_CATALOG",
+    "chargeable": false,
+    "auditedAt": "2026-12-27T07:16:25.694Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://127.0.0.1:36765/redirectshop",
+    "finalUrl": "http://127.0.0.1:36765/redirectshop",
+    "domain": "127.0.0.1",
+    "platform": null,
+    "currency": null,
+    "auditStatus": "error",
+    "ok": false,
+    "statusCode": null,
+    "isHttps": null,
+    "responseTimeMs": null,
+    "pagesFetched": 0,
+    "productCount": 0,
+    "variantCount": 0,
+    "productsTruncated": false,
+    "catalogScore": 0,
+    "catalogGrade": "F",
+    "scoreBreakdown": {
+      "dataQualityScore": 0,
+      "seoScore": null,
+      "trustScore": null,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 0
+    },
+    "priceSummary": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "median": null,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 0,
+      "outOfStockPercent": 0
+    },
+    "metrics": null,
+    "issues": [],
+    "topIssues": [],
+    "storefront": null,
+    "sampleProductPages": [],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "Audit failed (SSRF_BLOCKED): Blocked non-public address 169.254.169.254 (link-local / cloud metadata) for 169.254.169.254",
+    "warnings": [
+      {
+        "code": "REDIRECT_CHAIN",
+        "severity": "low",
+        "message": "[{\"from\":\"http://127.0.0.1:36765/redirectshop/products.json?limit=250&page=1\",\"to\":\"http://169.254.169.254/latest/meta-data/\",\"statusCode\":302}]"
+      }
+    ],
+    "error": {
+      "code": "SSRF_BLOCKED",
+      "message": "Blocked non-public address 169.254.169.254 (link-local / cloud metadata) for 169.254.169.254"
+    },
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": false,
+    "auditedAt": "2026-12-27T07:16:25.696Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://[bad-url",
+    "finalUrl": null,
+    "domain": null,
+    "platform": null,
+    "currency": null,
+    "auditStatus": "error",
+    "ok": false,
+    "statusCode": null,
+    "isHttps": null,
+    "responseTimeMs": null,
+    "pagesFetched": 0,
+    "productCount": 0,
+    "variantCount": 0,
+    "productsTruncated": false,
+    "catalogScore": 0,
+    "catalogGrade": "F",
+    "scoreBreakdown": {
+      "dataQualityScore": 0,
+      "seoScore": null,
+      "trustScore": null,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 0
+    },
+    "priceSummary": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "median": null,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 0,
+      "outOfStockPercent": 0
+    },
+    "metrics": null,
+    "issues": [],
+    "topIssues": [],
+    "storefront": null,
+    "sampleProductPages": [],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "Audit failed (INVALID_URL): Invalid URL: http://[bad-url",
+    "warnings": [],
+    "error": {
+      "code": "INVALID_URL",
+      "message": "Invalid URL: http://[bad-url"
+    },
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": false,
+    "auditedAt": "2026-12-27T07:16:25.697Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://127.0.0.1:41389/shopify",
+    "finalUrl": "http://127.0.0.1:41389/shopify",
+    "domain": "127.0.0.1",
+    "platform": null,
+    "currency": null,
+    "auditStatus": "skipped",
+    "ok": false,
+    "statusCode": null,
+    "isHttps": null,
+    "responseTimeMs": null,
+    "pagesFetched": 0,
+    "productCount": 0,
+    "variantCount": 0,
+    "productsTruncated": false,
+    "catalogScore": 0,
+    "catalogGrade": "F",
+    "scoreBreakdown": {
+      "dataQualityScore": 0,
+      "seoScore": null,
+      "trustScore": null,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 0
+    },
+    "priceSummary": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "median": null,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 0,
+      "outOfStockPercent": 0
+    },
+    "metrics": null,
+    "issues": [],
+    "topIssues": [],
+    "storefront": null,
+    "sampleProductPages": [],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "Skipped: robots.txt disallows the public catalog feed (Disallow: /).",
+    "warnings": [
+      {
+        "code": "ROBOTS_DISALLOWED",
+        "severity": "low",
+        "message": "robots.txt rule: Disallow: /"
+      }
+    ],
+    "error": null,
+    "skipped": true,
+    "skipReason": "robots_disallowed",
+    "chargeable": false,
+    "auditedAt": "2026-12-27T07:16:25.699Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://127.0.0.1:43627/slowshop",
+    "finalUrl": "http://127.0.0.1:43627/slowshop",
+    "domain": "127.0.0.1",
+    "platform": null,
+    "currency": null,
+    "auditStatus": "error",
+    "ok": false,
+    "statusCode": null,
+    "isHttps": null,
+    "responseTimeMs": null,
+    "pagesFetched": 0,
+    "productCount": 0,
+    "variantCount": 0,
+    "productsTruncated": false,
+    "catalogScore": 0,
+    "catalogGrade": "F",
+    "scoreBreakdown": {
+      "dataQualityScore": 0,
+      "seoScore": null,
+      "trustScore": null,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 0
+    },
+    "priceSummary": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "median": null,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 0,
+      "outOfStockPercent": 0
+    },
+    "metrics": null,
+    "issues": [],
+    "topIssues": [],
+    "storefront": null,
+    "sampleProductPages": [],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "Audit failed (TIMEOUT): Request timed out after 300 ms",
+    "warnings": [],
+    "error": {
+      "code": "TIMEOUT",
+      "message": "Request timed out after 300 ms"
+    },
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": false,
+    "auditedAt": "2026-12-27T07:16:25.701Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "http://127.0.0.1:36213/shopify",
+    "finalUrl": "http://127.0.0.1:36213/shopify",
+    "domain": "127.0.0.1",
+    "platform": "shopify",
+    "currency": "USD",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": 0,
+    "pagesFetched": 1,
+    "productCount": 4,
+    "variantCount": 7,
+    "productsTruncated": false,
+    "catalogScore": 99,
+    "catalogGrade": "A",
+    "scoreBreakdown": {
+      "dataQualityScore": 69.2,
+      "seoScore": null,
+      "trustScore": null,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 99
+    },
+    "priceSummary": {
+      "currency": "USD",
+      "min": 50,
+      "max": 70,
+      "median": 55,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 1,
+      "outOfStockPercent": 25
+    },
+    "metrics": {
+      "productCount": 4,
+      "variantCount": 7,
+      "missingDescription": 0,
+      "thinDescription": 0,
+      "missingImages": 0,
+      "singleImage": 1,
+      "altText": {
+        "known": false,
+        "source": "none",
+        "productsChecked": 0,
+        "productsMissingAlt": 0,
+        "imagesMissingAlt": 0
+      },
+      "skuCheckableProducts": 4,
+      "missingSku": 0,
+      "duplicateSkuProducts": 0,
+      "duplicateSkuGroups": 0,
+      "zeroPrice": 0,
+      "invalidCompareAt": 0,
+      "duplicateTitleGroups": 0,
+      "duplicateTitleProducts": 0,
+      "missingCategory": 0,
+      "titleTooLong": 0,
+      "onSaleProducts": 0,
+      "outOfStockProducts": 1,
+      "priceMin": 50,
+      "priceMax": 70,
+      "priceMedian": 55,
+      "categories": 0,
+      "vendors": 1,
+      "tagsUsed": 3
+    },
+    "issues": [
+      {
+        "code": "SINGLE_IMAGE",
+        "category": "catalog",
+        "title": "Products with only one image",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 25,
+        "impact": 0.8,
+        "fix": "Add 2–5 images per product (front, detail, in-use, scale) to lift conversion rates.",
+        "detail": "1 of 4 products have only one image.",
+        "rank": 1
+      }
+    ],
+    "topIssues": [
+      {
+        "code": "SINGLE_IMAGE",
+        "category": "catalog",
+        "title": "Products with only one image",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 25,
+        "impact": 0.8,
+        "fix": "Add 2–5 images per product (front, detail, in-use, scale) to lift conversion rates.",
+        "detail": "1 of 4 products have only one image.",
+        "rank": 1
+      }
+    ],
+    "storefront": null,
+    "sampleProductPages": [],
+    "changes": {
+      "status": "compared",
+      "baselineCapturedAt": "2026-12-27T07:16:26.604Z",
+      "comparedAt": "2026-12-27T07:16:26.608Z",
+      "newProducts": [
+        {
+          "id": "1999",
+          "title": "Brand New Product",
+          "price": 70,
+          "available": true
+        }
+      ],
+      "removedProducts": [
+        {
+          "id": "1004",
+          "title": "Mock Product 4",
+          "price": 50
+        }
+      ],
+      "priceChanges": [
+        {
+          "id": "1001",
+          "title": "Mock Product 1",
+          "variant": "SKU-1-M",
+          "oldPrice": 50,
+          "newPrice": 55,
+          "changePercent": 10,
+          "direction": "up",
+          "oldCompareAtPrice": null,
+          "newCompareAtPrice": null
+        }
+      ],
+      "stockChanges": [
+        {
+          "id": "1001",
+          "title": "Mock Product 1",
+          "scope": "variant",
+          "variant": "SKU-1-L",
+          "change": "out_of_stock",
+          "price": 55
+        },
+        {
+          "id": "1002",
+          "title": "Mock Product 2",
+          "scope": "product",
+          "variant": null,
+          "change": "out_of_stock",
+          "price": 50
+        }
+      ],
+      "counts": {
+        "newProducts": 1,
+        "removedProducts": 1,
+        "priceChanges": 1,
+        "stockChanges": 2,
+        "totalChanges": 5
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "Shopify store · 4 products · Catalog Health 99/100 (A) · Top issues: Products with only one image (25%)",
+    "warnings": [],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T07:16:26.608Z",
+    "actorVersion": "0.1.0"
+  }
+]

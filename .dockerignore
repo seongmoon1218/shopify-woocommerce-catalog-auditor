@@ -1,0 +1,12 @@
+node_modules
+storage
+.actor/storage
+test
+examples
+docs
+.coverage
+coverage
+.git
+.gitignore
+*.log
+.DS_Store

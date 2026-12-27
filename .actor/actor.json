@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-woocommerce-catalog-auditor",
+  "title": "Shopify & WooCommerce Catalog Auditor — Product Data Quality, SEO & Price Monitor",
+  "description": "Audit Shopify and WooCommerce store catalogs from their public feeds: missing or thin descriptions, images without alt text, missing SKU, zero prices, duplicate titles, missing categories, storefront SEO, policy links and Product structured data. Get a 0-100 Catalog Health Score, ranked fixes and new-product, price-change and stock-change detection between runs. No login, no API keys, no proxies; SSRF-safe and robots.txt-friendly.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "defaultMemoryMbytes": 512,
+  "usesStandbyMode": false
+}

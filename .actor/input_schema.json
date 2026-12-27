@@ -1,0 +1,110 @@
+{
+  "title": "Shopify & WooCommerce Catalog Auditor input",
+  "description": "Paste Shopify and WooCommerce store URLs (domains, homepages, or the folder where WooCommerce is installed). The Actor reads each store's public catalog (Shopify /products.json or the WooCommerce Store API — no login, no API keys), audits product data quality (descriptions, images, alt text, SKU, prices, duplicates, categories), storefront SEO, policy links and Product structured data, scores the store 0-100, and remembers the catalog between runs to report new products, price changes and stock changes.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "storeUrls": {
+      "title": "Store URLs to audit",
+      "type": "array",
+      "description": "Shopify or WooCommerce store addresses: a bare domain (allbirds.com), a homepage URL, or a store folder URL (example.com/shop). Each store produces one dataset item. Two real stores are prefilled (one Shopify, one WooCommerce) — press Start to try it right away.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://www.allbirds.com"
+        },
+        {
+          "url": "https://demo.woostify.com"
+        }
+      ],
+      "example": [
+        {
+          "url": "https://www.allbirds.com"
+        },
+        {
+          "url": "https://demo.woostify.com"
+        }
+      ]
+    },
+    "maxProductsPerStore": {
+      "sectionCaption": "Catalog & checks",
+      "sectionDescription": "Safe defaults are pre-set. Only public catalog endpoints and pages are fetched; private/loopback addresses are blocked (SSRF guard), responses are size-capped and every request has a timeout. robots.txt is respected by default.",
+      "title": "Max products per store",
+      "type": "integer",
+      "description": "Maximum products read per store (1-5000). Leave at 500 for a fast full audit of most stores. Larger stores are marked productsTruncated = true.",
+      "default": 500,
+      "minimum": 1,
+      "maximum": 5000
+    },
+    "sampleProductPages": {
+      "title": "Product pages to inspect",
+      "type": "integer",
+      "description": "How many product pages per store are fetched to check Product JSON-LD structured data, H1 and <img> alt text (0 = catalog feed only, no product pages).",
+      "default": 1,
+      "minimum": 0,
+      "maximum": 3
+    },
+    "thinDescriptionWords": {
+      "title": "Thin description threshold (words)",
+      "type": "integer",
+      "description": "Products whose description has fewer words than this are flagged as thin.",
+      "default": 30,
+      "minimum": 5,
+      "maximum": 200
+    },
+    "checkStorefront": {
+      "title": "Check homepage SEO, policies & sitemap",
+      "type": "boolean",
+      "description": "Fetch the homepage, robots.txt and sitemap once per store to check title, meta description, canonical, Open Graph, policy links (refund, shipping, privacy, terms, contact) and sitemap. Turn off for catalog-only audits (cheaper and faster, score is then based on catalog data quality only).",
+      "default": true
+    },
+    "trackChanges": {
+      "title": "Track new products, price & stock changes",
+      "type": "boolean",
+      "description": "Store a compact catalog snapshot in a named key-value store in your account. The first run is a baseline; later runs (e.g. on a schedule) report new products, removed products, price changes and stock changes since the last run.",
+      "default": true
+    },
+    "stateStoreName": {
+      "title": "Change-tracking state store name",
+      "type": "string",
+      "description": "Name of the key-value store that holds the per-store snapshots. Change it to keep separate watchlists.",
+      "default": "catalog-auditor-state",
+      "editor": "textfield"
+    },
+    "respectRobotsTxt": {
+      "title": "Respect robots.txt",
+      "type": "boolean",
+      "description": "When enabled (default), catalog feeds or pages disallowed by the site's robots.txt are skipped and reported as skipped / partially checked (not charged when nothing can be audited).",
+      "default": true
+    },
+    "requestTimeoutSecs": {
+      "title": "Request timeout (seconds)",
+      "type": "integer",
+      "description": "Maximum time for each request (redirects included). Stores that do not answer in time are reported as a TIMEOUT error (not charged).",
+      "default": 15,
+      "minimum": 3,
+      "maximum": 60,
+      "unit": "seconds"
+    },
+    "maxResponseKb": {
+      "title": "Max response size (KB)",
+      "type": "integer",
+      "description": "Responses larger than this are truncated before analysis, protecting memory and keeping runs fast.",
+      "default": 2048,
+      "minimum": 64,
+      "maximum": 10240,
+      "unit": "KB"
+    },
+    "maxConcurrency": {
+      "title": "Max concurrent stores",
+      "type": "integer",
+      "description": "Number of stores audited in parallel. Keep it at 3-5 to stay polite to store servers.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    }
+  },
+  "required": [
+    "storeUrls"
+  ]
+}

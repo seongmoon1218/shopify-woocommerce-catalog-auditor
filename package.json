@@ -1,0 +1,22 @@
+{
+  "name": "apify-shopify-woocommerce-catalog-auditor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Apify Actor: Shopify & WooCommerce Catalog Auditor - product data quality, storefront SEO, policies and price/stock change monitor.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test --test-reporter=spec \"test/*.test.js\"",
+    "sample": "node scripts/generate-sample.js",
+    "live": "node scripts/live-smoke.js"
+  },
+  "dependencies": {
+    "apify": "^3.8.0",
+    "cheerio": "^1.0.0"
+  }
+}

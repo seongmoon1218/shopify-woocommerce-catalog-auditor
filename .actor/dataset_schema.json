@@ -1,0 +1,385 @@
+{
+  "actorSpecification": 1,
+  "title": "Shopify & WooCommerce Catalog Auditor result",
+  "description": "One item per store: platform and product counts, catalog data quality metrics and issues with fixes, storefront SEO and policy checks, sampled product page structured data, 0-100 Catalog Health Score and changes since the last run.",
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "StoreCatalogAuditItem",
+    "type": "object",
+    "properties": {
+      "storeUrl": { "type": "string", "title": "Input store", "description": "The store URL or domain as submitted.", "example": "https://www.allbirds.com" },
+      "finalUrl": { "type": ["string", "null"], "title": "Final URL", "description": "Normalized base URL that was audited (trailing slash removed).", "example": "https://www.allbirds.com" },
+      "domain": { "type": ["string", "null"], "title": "Domain", "description": "Hostname without www.", "example": "allbirds.com" },
+      "platform": { "type": ["string", "null"], "title": "Platform", "description": "Detected e-commerce platform: shopify or woocommerce (null for error/skipped records).", "example": "shopify" },
+      "currency": { "type": ["string", "null"], "title": "Currency", "description": "Store currency code when declared by the feed.", "example": "USD" },
+      "auditStatus": { "type": "string", "title": "Audit status", "enum": ["audited", "not_supported", "skipped", "error"], "description": "audited = catalog read and scored (charged); not_supported = no public Shopify/WooCommerce catalog or empty catalog (free); skipped = robots.txt disallowed the catalog feed (free); error = unreachable/blocked/invalid (free).", "example": "audited" },
+      "ok": { "type": "boolean", "title": "OK", "description": "True when a catalog was read and audited.", "example": true },
+      "statusCode": { "type": ["integer", "null"], "title": "Status code", "description": "HTTP status of the catalog feed (or the last rejected feed for not_supported records).", "example": 200 },
+      "isHttps": { "type": ["boolean", "null"], "title": "HTTPS", "description": "Whether the audited base URL is served over HTTPS.", "example": true },
+      "responseTimeMs": { "type": ["integer", "null"], "title": "Response time (ms)", "description": "Time to fetch the first catalog page, in milliseconds.", "example": 185 },
+      "pagesFetched": { "type": "integer", "title": "Catalog pages fetched", "description": "Number of catalog API pages read.", "example": 1 },
+      "productCount": { "type": "integer", "title": "Products audited", "description": "Number of products read from the public catalog feed (capped by maxProductsPerStore).", "example": 30 },
+      "variantCount": { "type": "integer", "title": "Variants", "description": "Total variants across the audited products.", "example": 248 },
+      "productsTruncated": { "type": "boolean", "title": "Catalog truncated", "description": "True when the store has more products than maxProductsPerStore.", "example": false },
+      "catalogScore": { "type": "integer", "title": "Catalog Health Score", "minimum": 0, "maximum": 100, "description": "0-100 = data quality (max 70) + storefront SEO (max 20) + trust/policies (max 10). With checkStorefront off, catalog data quality is rescaled to 100.", "example": 91 },
+      "catalogGrade": { "type": "string", "title": "Grade", "enum": ["A", "B", "C", "D", "F"], "description": "A>=85, B>=70, C>=55, D>=40, F<40.", "example": "A" },
+      "scoreBreakdown": {
+        "type": "object",
+        "title": "Score breakdown",
+        "description": "How the Catalog Health Score was computed.",
+        "properties": {
+          "dataQualityScore": { "type": "number", "description": "0-70: catalog data quality." },
+          "seoScore": { "type": ["number", "null"], "description": "0-20: storefront SEO and structured data (null when storefront checks are off)." },
+          "trustScore": { "type": ["number", "null"], "description": "0-10: policy and contact page links (null when storefront checks are off)." },
+          "maxPoints": { "type": "object", "properties": { "dataQuality": { "type": "integer" }, "seo": { "type": "integer" }, "trust": { "type": "integer" } } },
+          "total": { "type": "number", "description": "Sum of the category scores, rounded to an integer." }
+        }
+      },
+      "priceSummary": {
+        "type": "object",
+        "title": "Price & stock summary",
+        "description": "Price range, sale share and out-of-stock share of the audited catalog.",
+        "properties": {
+          "currency": { "type": ["string", "null"] },
+          "min": { "type": ["number", "null"] },
+          "max": { "type": ["number", "null"] },
+          "median": { "type": ["number", "null"] },
+          "onSaleProducts": { "type": "integer" },
+          "onSalePercent": { "type": "number" },
+          "outOfStockProducts": { "type": "integer" },
+          "outOfStockPercent": { "type": "number" }
+        }
+      },
+      "metrics": {
+        "type": ["object", "null"],
+        "title": "Catalog metrics",
+        "description": "Raw counts used by the checks (null for records without an audited catalog).",
+        "properties": {
+          "productCount": { "type": "integer" },
+          "variantCount": { "type": "integer" },
+          "missingDescription": { "type": "integer" },
+          "thinDescription": { "type": "integer" },
+          "missingImages": { "type": "integer" },
+          "singleImage": { "type": "integer" },
+          "altText": {
+            "type": "object",
+            "properties": {
+              "known": { "type": "boolean" },
+              "source": { "type": "string", "enum": ["catalog", "none"] },
+              "productsChecked": { "type": "integer" },
+              "productsMissingAlt": { "type": "integer" },
+              "imagesMissingAlt": { "type": "integer" }
+            }
+          },
+          "skuCheckableProducts": { "type": "integer" },
+          "missingSku": { "type": "integer" },
+          "duplicateSkuProducts": { "type": "integer" },
+          "duplicateSkuGroups": { "type": "integer" },
+          "zeroPrice": { "type": "integer" },
+          "invalidCompareAt": { "type": "integer" },
+          "duplicateTitleGroups": { "type": "integer" },
+          "duplicateTitleProducts": { "type": "integer" },
+          "missingCategory": { "type": "integer" },
+          "titleTooLong": { "type": "integer" },
+          "onSaleProducts": { "type": "integer" },
+          "outOfStockProducts": { "type": "integer" },
+          "priceMin": { "type": ["number", "null"] },
+          "priceMax": { "type": ["number", "null"] },
+          "priceMedian": { "type": ["number", "null"] },
+          "categories": { "type": "integer" },
+          "vendors": { "type": "integer" },
+          "tagsUsed": { "type": "integer" }
+        }
+      },
+      "issues": {
+        "type": "array",
+        "title": "Issues",
+        "description": "Every issue found, ranked by score impact: {rank, code, category, title, severity, affectedProducts, sharePercent, impact, fix, detail}.",
+        "items": {
+          "type": "object",
+          "properties": {
+            "rank": { "type": "integer" },
+            "code": { "type": "string" },
+            "category": { "type": "string", "enum": ["catalog", "seo", "trust"] },
+            "title": { "type": "string" },
+            "severity": { "type": "string", "enum": ["high", "medium", "low"] },
+            "affectedProducts": { "type": ["integer", "null"] },
+            "sharePercent": { "type": "number" },
+            "impact": { "type": "number" },
+            "fix": { "type": "string" },
+            "detail": { "type": ["string", "null"] }
+          }
+        }
+      },
+      "topIssues": {
+        "type": "array",
+        "title": "Top issues",
+        "description": "The 8 highest-impact issues (same shape as issues).",
+        "items": { "type": "object" }
+      },
+      "storefront": {
+        "type": ["object", "null"],
+        "title": "Storefront checks",
+        "description": "Homepage SEO, policy links, robots.txt and sitemap (null when checkStorefront is off or auditStatus is not audited).",
+        "properties": {
+          "checked": { "type": "boolean" },
+          "isHttps": { "type": "boolean" },
+          "homepageBlockedByRobots": { "type": "boolean" },
+          "homepage": {
+            "type": ["object", "null"],
+            "properties": {
+              "url": { "type": "string" },
+              "finalUrl": { "type": "string" },
+              "statusCode": { "type": "integer" },
+              "ok": { "type": "boolean" },
+              "isHttps": { "type": "boolean" },
+              "responseTimeMs": { "type": "integer" },
+              "contentType": { "type": ["string", "null"] },
+              "title": { "type": ["string", "null"] },
+              "titleLength": { "type": "integer" },
+              "metaDescription": { "type": ["string", "null"] },
+              "metaDescriptionLength": { "type": "integer" },
+              "canonical": { "type": ["string", "null"] },
+              "ogTitle": { "type": ["string", "null"] },
+              "ogImage": { "type": ["string", "null"] },
+              "lang": { "type": ["string", "null"] },
+              "metaRobots": { "type": ["string", "null"] },
+              "noindex": { "type": "boolean" },
+              "h1Count": { "type": "integer" },
+              "viewport": { "type": ["string", "null"] },
+              "jsonLdCount": { "type": "integer" },
+              "jsonLdTypes": { "type": "array", "items": { "type": "string" } },
+              "jsonLdParseErrors": { "type": "integer" },
+              "linkCount": { "type": "integer" },
+              "policies": {
+                "type": "object",
+                "properties": {
+                  "refundPolicy": { "type": ["string", "null"] },
+                  "shippingPolicy": { "type": ["string", "null"] },
+                  "privacyPolicy": { "type": ["string", "null"] },
+                  "termsOfService": { "type": ["string", "null"] },
+                  "contactPage": { "type": ["string", "null"] }
+                }
+              }
+            }
+          },
+          "homepageError": {
+            "type": ["object", "null"],
+            "properties": { "code": { "type": "string" }, "message": { "type": "string" } }
+          },
+          "robotsTxt": {
+            "type": "object",
+            "properties": {
+              "url": { "type": "string" },
+              "exists": { "type": "boolean" },
+              "statusCode": { "type": ["integer", "null"] },
+              "allowsHomepage": { "type": "boolean" },
+              "matchedRule": { "type": ["string", "null"] },
+              "allowsCatalog": { "type": ["boolean", "null"] },
+              "sitemaps": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "sitemap": {
+            "type": ["object", "null"],
+            "properties": {
+              "url": { "type": "string" },
+              "exists": { "type": "boolean" },
+              "statusCode": { "type": ["integer", "null"] },
+              "type": { "type": ["string", "null"] },
+              "urlCount": { "type": "integer" },
+              "childSitemapCount": { "type": "integer" },
+              "error": { "type": ["string", "null"] }
+            }
+          },
+          "policies": {
+            "type": ["object", "null"],
+            "properties": {
+              "refundPolicy": { "type": ["string", "null"] },
+              "shippingPolicy": { "type": ["string", "null"] },
+              "privacyPolicy": { "type": ["string", "null"] },
+              "termsOfService": { "type": ["string", "null"] },
+              "contactPage": { "type": ["string", "null"] }
+            }
+          }
+        }
+      },
+      "sampleProductPages": {
+        "type": "array",
+        "title": "Sampled product pages",
+        "description": "Product pages fetched for structured data, H1 and alt text checks.",
+        "items": {
+          "type": "object",
+          "properties": {
+            "url": { "type": "string" },
+            "finalUrl": { "type": "string" },
+            "ok": { "type": "boolean" },
+            "skipped": { "type": ["string", "null"] },
+            "statusCode": { "type": ["integer", "null"] },
+            "isHttps": { "type": ["boolean", "null"] },
+            "responseTimeMs": { "type": ["integer", "null"] },
+            "error": { "type": ["string", "null"] },
+            "title": { "type": ["string", "null"] },
+            "metaDescription": { "type": ["string", "null"] },
+            "canonical": { "type": ["string", "null"] },
+            "h1Count": { "type": "integer" },
+            "wordCount": { "type": "integer" },
+            "jsonLdCount": { "type": "integer" },
+            "jsonLdTypes": { "type": "array", "items": { "type": "string" } },
+            "jsonLdParseErrors": { "type": "integer" },
+            "imagesCount": { "type": "integer" },
+            "imagesMissingAlt": { "type": "integer" },
+            "structuredData": {
+              "type": "object",
+              "properties": {
+                "found": { "type": "boolean" },
+                "count": { "type": "integer" },
+                "fields": {
+                  "type": "object",
+                  "properties": {
+                    "name": { "type": "boolean" },
+                    "image": { "type": "boolean" },
+                    "offers": { "type": "boolean" },
+                    "price": { "type": "boolean" },
+                    "currency": { "type": "boolean" },
+                    "availability": { "type": "boolean" },
+                    "identifier": { "type": "boolean" },
+                    "brand": { "type": "boolean" }
+                  }
+                },
+                "missingFields": { "type": "array", "items": { "type": "string" } }
+              }
+            }
+          }
+        }
+      },
+      "changes": {
+        "type": "object",
+        "title": "Changes since last run",
+        "description": "Snapshot diff for scheduled monitoring: new products, removed products, price changes and stock changes.",
+        "properties": {
+          "status": { "type": "string", "enum": ["baseline", "compared", "disabled", "error"] },
+          "baselineCapturedAt": { "type": ["string", "null"] },
+          "comparedAt": { "type": ["string", "null"] },
+          "newProducts": { "type": "array", "items": { "type": "object" } },
+          "removedProducts": { "type": "array", "items": { "type": "object" } },
+          "priceChanges": { "type": "array", "items": { "type": "object" } },
+          "stockChanges": { "type": "array", "items": { "type": "object" } },
+          "counts": {
+            "type": "object",
+            "properties": {
+              "newProducts": { "type": "integer" },
+              "removedProducts": { "type": "integer" },
+              "priceChanges": { "type": "integer" },
+              "stockChanges": { "type": "integer" },
+              "totalChanges": { "type": "integer" }
+            }
+          },
+          "listsTruncated": { "type": "boolean" },
+          "removedOmitted": { "type": "boolean" }
+        }
+      },
+      "rejectedFeeds": {
+        "type": "array",
+        "title": "Rejected feed probes",
+        "description": "Catalog endpoints that were tried but did not return a Shopify or WooCommerce payload: [{platform, variant, statusCode|status, reason}].",
+        "items": { "type": "object" }
+      },
+      "catalogHealthSummary": { "type": "string", "title": "Summary", "description": "One-line summary: platform, products, score and top issues." },
+      "warnings": {
+        "type": "array",
+        "title": "Warnings",
+        "description": "Technical warnings: [{code, severity: high|medium|low|info, message}].",
+        "items": {
+          "type": "object",
+          "properties": {
+            "code": { "type": "string" },
+            "severity": { "type": "string", "enum": ["high", "medium", "low", "info"] },
+            "message": { "type": "string" }
+          }
+        }
+      },
+      "error": {
+        "type": ["object", "null"],
+        "title": "Error",
+        "description": "Error details for auditStatus=error/not_supported. Codes: SSRF_BLOCKED, TIMEOUT, DNS_ERROR, NETWORK_ERROR, TOO_MANY_REDIRECTS, INVALID_URL, BLOCKED_PROTOCOL, NOT_ECOMMERCE_FEED, EMPTY_CATALOG.",
+        "properties": { "code": { "type": "string" }, "message": { "type": "string" } }
+      },
+      "skipped": { "type": "boolean", "title": "Skipped", "description": "True when skipped because robots.txt disallows the catalog feed." },
+      "skipReason": { "type": ["string", "null"], "title": "Skip reason", "description": "robots_disallowed, NOT_ECOMMERCE_FEED or EMPTY_CATALOG." },
+      "chargeable": { "type": "boolean", "title": "Chargeable", "description": "True when the store-audited event was (or is eligible to be) charged." },
+      "auditedAt": { "type": "string", "title": "Audited at", "format": "date-time", "description": "ISO timestamp of the audit." },
+      "actorVersion": { "type": "string", "title": "Actor version", "description": "Version of this Actor that produced the record." }
+    }
+  },
+  "views": {
+    "stores": {
+      "title": "Stores",
+      "description": "One row per store: Catalog Health Score, platform, product count and one-line summary.",
+      "transformation": {
+        "fields": [
+          "catalogScore",
+          "catalogGrade",
+          "storeUrl",
+          "platform",
+          "productCount",
+          "variantCount",
+          "currency",
+          "auditStatus",
+          "catalogHealthSummary",
+          "chargeable",
+          "auditedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "catalogScore": { "label": "Score", "format": "number" },
+          "storeUrl": { "label": "Store", "format": "link" },
+          "productCount": { "label": "Products", "format": "number" }
+        }
+      }
+    },
+    "issues": {
+      "title": "Issues & Fixes",
+      "description": "Ranked issues with affected product counts, share, score impact and plain-English fixes.",
+      "transformation": {
+        "fields": ["catalogScore", "catalogGrade", "storeUrl", "platform", "topIssues", "issues", "scoreBreakdown"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "catalogScore": { "label": "Score", "format": "number" },
+          "storeUrl": { "label": "Store", "format": "link" }
+        }
+      }
+    },
+    "changes": {
+      "title": "Price & Stock Changes",
+      "description": "New products, removed products, price changes and stock changes detected since the previous run.",
+      "transformation": {
+        "fields": ["storeUrl", "platform", "productCount", "changes", "priceSummary"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "storeUrl": { "label": "Store", "format": "link" },
+          "productCount": { "label": "Products", "format": "number" }
+        }
+      }
+    },
+    "catalog": {
+      "title": "Catalog Metrics",
+      "description": "Raw catalog metrics, price summary and technical warnings per store.",
+      "transformation": {
+        "fields": ["storeUrl", "platform", "productCount", "variantCount", "priceSummary", "metrics", "warnings"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "storeUrl": { "label": "Store", "format": "link" },
+          "productCount": { "label": "Products", "format": "number" }
+        }
+      }
+    }
+  }
+}

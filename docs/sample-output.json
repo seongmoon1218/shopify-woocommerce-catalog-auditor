@@ -1,0 +1,819 @@
+[
+  {
+    "storeUrl": "https://www.allbirds.com",
+    "finalUrl": "https://www.allbirds.com",
+    "domain": "allbirds.com",
+    "platform": "shopify",
+    "currency": "USD",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": true,
+    "responseTimeMs": 95,
+    "pagesFetched": 2,
+    "productCount": 329,
+    "variantCount": 3661,
+    "productsTruncated": false,
+    "catalogScore": 92,
+    "catalogGrade": "A",
+    "scoreBreakdown": {
+      "dataQualityScore": 65.6,
+      "seoScore": 20,
+      "trustScore": 6,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 92
+    },
+    "priceSummary": {
+      "currency": "USD",
+      "min": 14,
+      "max": 500,
+      "median": 90,
+      "onSaleProducts": 174,
+      "onSalePercent": 52.9,
+      "outOfStockProducts": 3,
+      "outOfStockPercent": 0.9
+    },
+    "metrics": {
+      "productCount": 329,
+      "variantCount": 3661,
+      "missingDescription": 36,
+      "thinDescription": 49,
+      "missingImages": 0,
+      "singleImage": 1,
+      "altText": {
+        "known": false,
+        "source": "none",
+        "productsChecked": 0,
+        "productsMissingAlt": 0,
+        "imagesMissingAlt": 0
+      },
+      "skuCheckableProducts": 329,
+      "missingSku": 0,
+      "duplicateSkuProducts": 0,
+      "duplicateSkuGroups": 0,
+      "zeroPrice": 0,
+      "invalidCompareAt": 0,
+      "duplicateTitleGroups": 0,
+      "duplicateTitleProducts": 0,
+      "missingCategory": 1,
+      "titleTooLong": 6,
+      "onSaleProducts": 174,
+      "outOfStockProducts": 3,
+      "priceMin": 14,
+      "priceMax": 500,
+      "priceMedian": 90,
+      "categories": 0,
+      "vendors": 1,
+      "tagsUsed": 654
+    },
+    "issues": [
+      {
+        "code": "IMAGES_MISSING_ALT",
+        "category": "catalog",
+        "title": "Product images without alt text",
+        "severity": "medium",
+        "affectedProducts": null,
+        "sharePercent": 41.8,
+        "impact": 2.5,
+        "fix": "Fill the alt text of every product image with a short descriptive phrase (what the product is, colour, variant). It helps image search and accessibility.",
+        "detail": "Sampled product pages: 38 of 91 <img> tags have empty alt text (1 page(s) sampled).",
+        "rank": 1
+      },
+      {
+        "code": "MISSING_PRIVACY_POLICY",
+        "category": "trust",
+        "title": "Privacy policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a privacy policy and link it from the footer (required by GDPR/CCPA and ad platforms).",
+        "detail": null,
+        "rank": 2
+      },
+      {
+        "code": "MISSING_TERMS_OF_SERVICE",
+        "category": "trust",
+        "title": "Terms of service link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish terms of service and link them in the footer.",
+        "detail": null,
+        "rank": 3
+      },
+      {
+        "code": "MISSING_DESCRIPTION",
+        "category": "catalog",
+        "title": "Missing product description",
+        "severity": "high",
+        "affectedProducts": 36,
+        "sharePercent": 10.9,
+        "impact": 1,
+        "fix": "Write a unique description for each product (at least a short paragraph explaining what it is, who it is for and key specs). Empty descriptions hurt search rankings and conversions.",
+        "detail": "36 of 329 products have an empty description.",
+        "rank": 4
+      },
+      {
+        "code": "THIN_DESCRIPTION",
+        "category": "catalog",
+        "title": "Thin product description",
+        "severity": "medium",
+        "affectedProducts": 49,
+        "sharePercent": 14.9,
+        "impact": 0.9,
+        "fix": "Expand short descriptions to at least the configured word threshold with benefits, materials, sizing and use cases.",
+        "detail": "49 of 329 products have fewer than 30 words.",
+        "rank": 5
+      },
+      {
+        "code": "MISSING_CATEGORY",
+        "category": "catalog",
+        "title": "Products without a product type / category",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 0.3,
+        "impact": 0,
+        "fix": "Assign a product type (Shopify) or category (WooCommerce) to every product to power collections, filters and feeds.",
+        "detail": "1 of 329 products have no product type.",
+        "rank": 6
+      },
+      {
+        "code": "SINGLE_IMAGE",
+        "category": "catalog",
+        "title": "Products with only one image",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 0.3,
+        "impact": 0,
+        "fix": "Add 2–5 images per product (front, detail, in-use, scale) to lift conversion rates.",
+        "detail": "1 of 329 products have only one image.",
+        "rank": 7
+      },
+      {
+        "code": "TITLE_TOO_LONG",
+        "category": "catalog",
+        "title": "Product titles too long",
+        "severity": "low",
+        "affectedProducts": 6,
+        "sharePercent": 1.8,
+        "impact": 0,
+        "fix": "Shorten product titles to about 10–70 characters so they are not truncated in search results and collections.",
+        "detail": "6 of 329 product titles exceed 70 characters.",
+        "rank": 8
+      }
+    ],
+    "topIssues": [
+      {
+        "code": "IMAGES_MISSING_ALT",
+        "category": "catalog",
+        "title": "Product images without alt text",
+        "severity": "medium",
+        "affectedProducts": null,
+        "sharePercent": 41.8,
+        "impact": 2.5,
+        "fix": "Fill the alt text of every product image with a short descriptive phrase (what the product is, colour, variant). It helps image search and accessibility.",
+        "detail": "Sampled product pages: 38 of 91 <img> tags have empty alt text (1 page(s) sampled).",
+        "rank": 1
+      },
+      {
+        "code": "MISSING_PRIVACY_POLICY",
+        "category": "trust",
+        "title": "Privacy policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a privacy policy and link it from the footer (required by GDPR/CCPA and ad platforms).",
+        "detail": null,
+        "rank": 2
+      },
+      {
+        "code": "MISSING_TERMS_OF_SERVICE",
+        "category": "trust",
+        "title": "Terms of service link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish terms of service and link them in the footer.",
+        "detail": null,
+        "rank": 3
+      },
+      {
+        "code": "MISSING_DESCRIPTION",
+        "category": "catalog",
+        "title": "Missing product description",
+        "severity": "high",
+        "affectedProducts": 36,
+        "sharePercent": 10.9,
+        "impact": 1,
+        "fix": "Write a unique description for each product (at least a short paragraph explaining what it is, who it is for and key specs). Empty descriptions hurt search rankings and conversions.",
+        "detail": "36 of 329 products have an empty description.",
+        "rank": 4
+      },
+      {
+        "code": "THIN_DESCRIPTION",
+        "category": "catalog",
+        "title": "Thin product description",
+        "severity": "medium",
+        "affectedProducts": 49,
+        "sharePercent": 14.9,
+        "impact": 0.9,
+        "fix": "Expand short descriptions to at least the configured word threshold with benefits, materials, sizing and use cases.",
+        "detail": "49 of 329 products have fewer than 30 words.",
+        "rank": 5
+      },
+      {
+        "code": "MISSING_CATEGORY",
+        "category": "catalog",
+        "title": "Products without a product type / category",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 0.3,
+        "impact": 0,
+        "fix": "Assign a product type (Shopify) or category (WooCommerce) to every product to power collections, filters and feeds.",
+        "detail": "1 of 329 products have no product type.",
+        "rank": 6
+      },
+      {
+        "code": "SINGLE_IMAGE",
+        "category": "catalog",
+        "title": "Products with only one image",
+        "severity": "low",
+        "affectedProducts": 1,
+        "sharePercent": 0.3,
+        "impact": 0,
+        "fix": "Add 2–5 images per product (front, detail, in-use, scale) to lift conversion rates.",
+        "detail": "1 of 329 products have only one image.",
+        "rank": 7
+      },
+      {
+        "code": "TITLE_TOO_LONG",
+        "category": "catalog",
+        "title": "Product titles too long",
+        "severity": "low",
+        "affectedProducts": 6,
+        "sharePercent": 1.8,
+        "impact": 0,
+        "fix": "Shorten product titles to about 10–70 characters so they are not truncated in search results and collections.",
+        "detail": "6 of 329 product titles exceed 70 characters.",
+        "rank": 8
+      }
+    ],
+    "storefront": {
+      "checked": true,
+      "isHttps": true,
+      "homepageBlockedByRobots": false,
+      "homepage": {
+        "url": "https://www.allbirds.com/",
+        "finalUrl": "https://www.allbirds.com/",
+        "statusCode": 200,
+        "ok": true,
+        "isHttps": true,
+        "responseTimeMs": 85,
+        "contentType": "text/html; charset=utf-8",
+        "title": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
+        "titleLength": 50,
+        "metaDescription": "Allbirds: The world’s most comfortable shoes, flats, and clothing made with natural materials like merino wool and eucalyptus. FREE shipping & returns.",
+        "metaDescriptionLength": 151,
+        "canonical": "https://www.allbirds.com/",
+        "ogImage": "http://www.allbirds.com/cdn/shop/files/logo-seo.jpg?v=1753720776",
+        "lang": "en-US",
+        "metaRobots": null,
+        "noindex": false,
+        "h1Count": 1,
+        "viewport": "width=device-width,initial-scale=1",
+        "ogTitle": "The World’s Most Comfortable Shoes",
+        "jsonLdCount": 0,
+        "jsonLdTypes": [],
+        "jsonLdParseErrors": 0,
+        "policies": {
+          "refundPolicy": "https://www.allbirds.com/pages/returns-exchanges",
+          "shippingPolicy": "https://www.allbirds.com/collections/shop-all-26",
+          "privacyPolicy": null,
+          "termsOfService": null,
+          "contactPage": "https://www.allbirds.com/pages/help"
+        },
+        "linkCount": 80
+      },
+      "homepageError": null,
+      "robotsTxt": {
+        "url": "https://www.allbirds.com/robots.txt",
+        "exists": true,
+        "statusCode": 200,
+        "sitemaps": [
+          "https://www.allbirds.com/sitemap.xml"
+        ],
+        "allowsHomepage": true,
+        "matchedRule": null,
+        "allowsCatalog": true
+      },
+      "sitemap": {
+        "url": "https://www.allbirds.com/sitemap.xml",
+        "exists": true,
+        "statusCode": 200,
+        "type": "sitemapindex",
+        "urlCount": 0,
+        "childSitemapCount": 8
+      },
+      "policies": {
+        "refundPolicy": "https://www.allbirds.com/pages/returns-exchanges",
+        "shippingPolicy": "https://www.allbirds.com/collections/shop-all-26",
+        "privacyPolicy": null,
+        "termsOfService": null,
+        "contactPage": "https://www.allbirds.com/pages/help"
+      }
+    },
+    "sampleProductPages": [
+      {
+        "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah",
+        "finalUrl": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah",
+        "ok": true,
+        "skipped": null,
+        "statusCode": 200,
+        "isHttps": true,
+        "responseTimeMs": 104,
+        "error": null,
+        "title": "Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
+        "titleLength": 57,
+        "metaDescription": "",
+        "metaDescriptionLength": 0,
+        "canonical": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah",
+        "ogImage": "http://www.allbirds.com/cdn/shop/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT.png?v=1774551568",
+        "lang": "en-US",
+        "metaRobots": null,
+        "noindex": false,
+        "h1Count": 4,
+        "wordCount": 17550,
+        "jsonLdCount": 2,
+        "jsonLdTypes": [
+          "ProductGroup",
+          "Offer"
+        ],
+        "jsonLdParseErrors": 0,
+        "structuredData": {
+          "found": true,
+          "count": 1,
+          "fields": {
+            "name": true,
+            "image": true,
+            "offers": true,
+            "price": true,
+            "currency": true,
+            "availability": true,
+            "identifier": true,
+            "brand": true
+          },
+          "missingFields": []
+        },
+        "imagesCount": 91,
+        "imagesMissingAlt": 38
+      }
+    ],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [],
+    "catalogHealthSummary": "Shopify store · 329 products · Catalog Health 92/100 (A) · Top issues: Product images without alt text (41.8%); Privacy policy link not found; Terms of service link not found",
+    "warnings": [],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T07:16:27.926Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "storeUrl": "https://demo.woostify.com",
+    "finalUrl": "https://demo.woostify.com",
+    "domain": "demo.woostify.com",
+    "platform": "woocommerce",
+    "currency": "USD",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": true,
+    "responseTimeMs": 606,
+    "pagesFetched": 1,
+    "productCount": 12,
+    "variantCount": 22,
+    "productsTruncated": false,
+    "catalogScore": 74,
+    "catalogGrade": "B",
+    "scoreBreakdown": {
+      "dataQualityScore": 57.8,
+      "seoScore": 15.2,
+      "trustScore": 1,
+      "maxPoints": {
+        "dataQuality": 70,
+        "seo": 20,
+        "trust": 10
+      },
+      "total": 74
+    },
+    "priceSummary": {
+      "currency": "USD",
+      "min": 27,
+      "max": 140,
+      "median": 79,
+      "onSaleProducts": 0,
+      "onSalePercent": 0,
+      "outOfStockProducts": 4,
+      "outOfStockPercent": 33.3
+    },
+    "metrics": {
+      "productCount": 12,
+      "variantCount": 22,
+      "missingDescription": 0,
+      "thinDescription": 0,
+      "missingImages": 0,
+      "singleImage": 0,
+      "altText": {
+        "known": true,
+        "source": "catalog",
+        "productsChecked": 12,
+        "productsMissingAlt": 12,
+        "imagesMissingAlt": 48
+      },
+      "skuCheckableProducts": 8,
+      "missingSku": 8,
+      "duplicateSkuProducts": 0,
+      "duplicateSkuGroups": 0,
+      "zeroPrice": 0,
+      "invalidCompareAt": 0,
+      "duplicateTitleGroups": 0,
+      "duplicateTitleProducts": 0,
+      "missingCategory": 0,
+      "titleTooLong": 0,
+      "onSaleProducts": 0,
+      "outOfStockProducts": 4,
+      "priceMin": 27,
+      "priceMax": 140,
+      "priceMedian": 79,
+      "categories": 7,
+      "vendors": 0,
+      "tagsUsed": 7
+    },
+    "issues": [
+      {
+        "code": "IMAGES_MISSING_ALT",
+        "category": "catalog",
+        "title": "Product images without alt text",
+        "severity": "medium",
+        "affectedProducts": 12,
+        "sharePercent": 100,
+        "impact": 6.1,
+        "fix": "Fill the alt text of every product image with a short descriptive phrase (what the product is, colour, variant). It helps image search and accessibility.",
+        "detail": "12 of 12 checked products have images with empty alt text (48 images).",
+        "rank": 1
+      },
+      {
+        "code": "MISSING_SKU",
+        "category": "catalog",
+        "title": "Variants without SKU",
+        "severity": "medium",
+        "affectedProducts": 8,
+        "sharePercent": 100,
+        "impact": 6.1,
+        "fix": "Give every variant a unique SKU — required for reliable inventory, marketplaces and product feeds.",
+        "detail": "8 of 8 checkable products have a variant without SKU.",
+        "rank": 2
+      },
+      {
+        "code": "MISSING_REFUND_POLICY",
+        "category": "trust",
+        "title": "Refund / return policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 3,
+        "fix": "Publish a refund policy and link it in the footer (required by payment providers and marketplaces).",
+        "detail": null,
+        "rank": 3
+      },
+      {
+        "code": "MISSING_SHIPPING_POLICY",
+        "category": "trust",
+        "title": "Shipping policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a shipping/delivery policy with costs and times and link it in the footer.",
+        "detail": null,
+        "rank": 4
+      },
+      {
+        "code": "MISSING_PRIVACY_POLICY",
+        "category": "trust",
+        "title": "Privacy policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a privacy policy and link it from the footer (required by GDPR/CCPA and ad platforms).",
+        "detail": null,
+        "rank": 5
+      },
+      {
+        "code": "MISSING_TERMS_OF_SERVICE",
+        "category": "trust",
+        "title": "Terms of service link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish terms of service and link them in the footer.",
+        "detail": null,
+        "rank": 6
+      },
+      {
+        "code": "MISSING_META_DESCRIPTION",
+        "category": "seo",
+        "title": "Homepage has no meta description",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.8,
+        "fix": "Add a 50–160 character meta description that mentions what the store sells and a reason to click.",
+        "detail": null,
+        "rank": 7
+      },
+      {
+        "code": "INCOMPLETE_PRODUCT_STRUCTURED_DATA",
+        "category": "seo",
+        "title": "Product structured data is incomplete",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.8,
+        "fix": "Complete the Product JSON-LD fields listed in the issue details (price, currency, availability, image, identifier, brand) so Google and AI shopping agents can read the product.",
+        "detail": "Missing fields: price, currency, brand.",
+        "rank": 8
+      },
+      {
+        "code": "MISSING_OG_IMAGE",
+        "category": "seo",
+        "title": "Homepage has no Open Graph image",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.2,
+        "fix": "Add og:image (1200×630) so shared links on social and chat apps show a preview image.",
+        "detail": null,
+        "rank": 9
+      }
+    ],
+    "topIssues": [
+      {
+        "code": "IMAGES_MISSING_ALT",
+        "category": "catalog",
+        "title": "Product images without alt text",
+        "severity": "medium",
+        "affectedProducts": 12,
+        "sharePercent": 100,
+        "impact": 6.1,
+        "fix": "Fill the alt text of every product image with a short descriptive phrase (what the product is, colour, variant). It helps image search and accessibility.",
+        "detail": "12 of 12 checked products have images with empty alt text (48 images).",
+        "rank": 1
+      },
+      {
+        "code": "MISSING_SKU",
+        "category": "catalog",
+        "title": "Variants without SKU",
+        "severity": "medium",
+        "affectedProducts": 8,
+        "sharePercent": 100,
+        "impact": 6.1,
+        "fix": "Give every variant a unique SKU — required for reliable inventory, marketplaces and product feeds.",
+        "detail": "8 of 8 checkable products have a variant without SKU.",
+        "rank": 2
+      },
+      {
+        "code": "MISSING_REFUND_POLICY",
+        "category": "trust",
+        "title": "Refund / return policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 3,
+        "fix": "Publish a refund policy and link it in the footer (required by payment providers and marketplaces).",
+        "detail": null,
+        "rank": 3
+      },
+      {
+        "code": "MISSING_SHIPPING_POLICY",
+        "category": "trust",
+        "title": "Shipping policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a shipping/delivery policy with costs and times and link it in the footer.",
+        "detail": null,
+        "rank": 4
+      },
+      {
+        "code": "MISSING_PRIVACY_POLICY",
+        "category": "trust",
+        "title": "Privacy policy link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish a privacy policy and link it from the footer (required by GDPR/CCPA and ad platforms).",
+        "detail": null,
+        "rank": 5
+      },
+      {
+        "code": "MISSING_TERMS_OF_SERVICE",
+        "category": "trust",
+        "title": "Terms of service link not found",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 2,
+        "fix": "Publish terms of service and link them in the footer.",
+        "detail": null,
+        "rank": 6
+      },
+      {
+        "code": "MISSING_META_DESCRIPTION",
+        "category": "seo",
+        "title": "Homepage has no meta description",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.8,
+        "fix": "Add a 50–160 character meta description that mentions what the store sells and a reason to click.",
+        "detail": null,
+        "rank": 7
+      },
+      {
+        "code": "INCOMPLETE_PRODUCT_STRUCTURED_DATA",
+        "category": "seo",
+        "title": "Product structured data is incomplete",
+        "severity": "low",
+        "affectedProducts": null,
+        "impact": 1.8,
+        "fix": "Complete the Product JSON-LD fields listed in the issue details (price, currency, availability, image, identifier, brand) so Google and AI shopping agents can read the product.",
+        "detail": "Missing fields: price, currency, brand.",
+        "rank": 8
+      }
+    ],
+    "storefront": {
+      "checked": true,
+      "isHttps": true,
+      "homepageBlockedByRobots": false,
+      "homepage": {
+        "url": "https://demo.woostify.com/",
+        "finalUrl": "https://demo.woostify.com/",
+        "statusCode": 200,
+        "ok": true,
+        "isHttps": true,
+        "responseTimeMs": 1212,
+        "contentType": "text/html; charset=UTF-8",
+        "title": "Woostify Pro Demo – Just another WordPress site",
+        "titleLength": 47,
+        "metaDescription": null,
+        "metaDescriptionLength": 0,
+        "canonical": "https://demo.woostify.com/",
+        "ogImage": null,
+        "lang": "en-US",
+        "metaRobots": "max-image-preview:large",
+        "noindex": false,
+        "h1Count": 0,
+        "viewport": "width=device-width, initial-scale=1",
+        "ogTitle": null,
+        "jsonLdCount": 0,
+        "jsonLdTypes": [],
+        "jsonLdParseErrors": 0,
+        "policies": {
+          "refundPolicy": null,
+          "shippingPolicy": null,
+          "privacyPolicy": null,
+          "termsOfService": null,
+          "contactPage": "https://demo.woostify.com/contact-us/"
+        },
+        "linkCount": 45
+      },
+      "homepageError": null,
+      "robotsTxt": {
+        "url": "https://demo.woostify.com/robots.txt",
+        "exists": true,
+        "statusCode": 200,
+        "sitemaps": [
+          "https://demo.woostify.com/wp-sitemap.xml"
+        ],
+        "allowsHomepage": true,
+        "matchedRule": null,
+        "allowsCatalog": true
+      },
+      "sitemap": {
+        "url": "https://demo.woostify.com/wp-sitemap.xml",
+        "exists": true,
+        "statusCode": 200,
+        "type": "sitemapindex",
+        "urlCount": 0,
+        "childSitemapCount": 8
+      },
+      "policies": {
+        "refundPolicy": null,
+        "shippingPolicy": null,
+        "privacyPolicy": null,
+        "termsOfService": null,
+        "contactPage": "https://demo.woostify.com/contact-us/"
+      }
+    },
+    "sampleProductPages": [
+      {
+        "url": "https://demo.woostify.com/product/sport-sandal/",
+        "finalUrl": "https://demo.woostify.com/product/sport-sandal/",
+        "ok": true,
+        "skipped": null,
+        "statusCode": 200,
+        "isHttps": true,
+        "responseTimeMs": 612,
+        "error": null,
+        "title": "Sport Sandal – Woostify Pro Demo",
+        "titleLength": 32,
+        "metaDescription": null,
+        "metaDescriptionLength": 0,
+        "canonical": "https://demo.woostify.com/product/sport-sandal/",
+        "ogImage": "https://demo.woostify.com/wp-content/uploads/2019/03/12-1.jpg",
+        "lang": "en-US",
+        "metaRobots": "max-image-preview:large",
+        "noindex": false,
+        "h1Count": 1,
+        "wordCount": 18182,
+        "jsonLdCount": 7,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "ListItem",
+          "Product",
+          "Offer"
+        ],
+        "jsonLdParseErrors": 0,
+        "structuredData": {
+          "found": true,
+          "count": 1,
+          "fields": {
+            "name": true,
+            "image": true,
+            "offers": true,
+            "price": false,
+            "currency": false,
+            "availability": true,
+            "identifier": true,
+            "brand": false
+          },
+          "missingFields": [
+            "price",
+            "currency",
+            "brand"
+          ]
+        },
+        "imagesCount": 16,
+        "imagesMissingAlt": 1
+      }
+    ],
+    "changes": {
+      "status": "disabled",
+      "baselineCapturedAt": null,
+      "comparedAt": null,
+      "newProducts": [],
+      "removedProducts": [],
+      "priceChanges": [],
+      "stockChanges": [],
+      "counts": {
+        "newProducts": 0,
+        "removedProducts": 0,
+        "priceChanges": 0,
+        "stockChanges": 0,
+        "totalChanges": 0
+      },
+      "listsTruncated": false,
+      "removedOmitted": false
+    },
+    "rejectedFeeds": [
+      {
+        "platform": "shopify",
+        "variant": "products-json",
+        "statusCode": 404
+      }
+    ],
+    "catalogHealthSummary": "WooCommerce store · 12 products · Catalog Health 74/100 (B) · Top issues: Product images without alt text (100%); Variants without SKU (100%); Refund / return policy link not found",
+    "warnings": [],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T07:16:28.816Z",
+    "actorVersion": "0.1.0"
+  }
+]
