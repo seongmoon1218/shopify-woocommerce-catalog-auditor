@@ -1,5 +1,19 @@
 # Shopify & WooCommerce Catalog Auditor — Product Data Quality, SEO & Price Monitor
 
+[![▶ Try for free on Apify](https://img.shields.io/badge/%E2%96%B6%20Try%20for%20free%20on%20Apify-2f7d32?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/feedtools-kr/shopify-woocommerce-catalog-auditor)
+[![Price — $0.004/store](https://img.shields.io/badge/price-%240.004%2Fstore-blue?style=flat-square)](https://apify.com/feedtools-kr/shopify-woocommerce-catalog-auditor)
+[![Free plan — first 25 stores free](https://img.shields.io/badge/free%20plan-first%2025%20stores%20free-brightgreen?style=flat-square)](https://apify.com/feedtools-kr/shopify-woocommerce-catalog-auditor)
+
+**▶ Try for free on Apify: https://apify.com/feedtools-kr/shopify-woocommerce-catalog-auditor** — first 25 audited stores free for Apify free-plan users, then **$0.004/store**. The demo is prefilled with `allbirds.com` and `demo.woostify.com`.
+
+## Related Tools (by FeedTools)
+
+- **[Product Feed Validator & Auto-Fix (Google Merchant / Meta)](https://apify.com/feedtools-kr/product-feed-validator)** — validate CSV/TSV/JSON product feeds against 34 Google Merchant Center / Meta rules and auto-fix safe formatting errors. Also on [RapidAPI](https://rapidapi.com/seongmoon1218/api/product-feed-validator1).
+- **[Local Business Website Audit + Contact & Social Lead Qualifier](https://apify.com/feedtools-kr/local-business-website-audit)** — audit local business websites for SEO, mobile, security and contactability, with a 0–100 lead score.
+- **[Shopify & WooCommerce Catalog Auditor](https://apify.com/feedtools-kr/shopify-woocommerce-catalog-auditor)** — this Actor: product data quality, storefront SEO, policies, structured data and price/stock change monitoring.
+
+**Published demo tasks:** [Allbirds Shopify catalog](https://apify.com/feedtools-kr/shopify-woocommerce-catalog-auditor/examples/allbirds-shopify-catalog-health-demo) · [Audit example.com](https://apify.com/feedtools-kr/local-business-website-audit/examples/audit-example-com-free-lead-seo-demo) · [4-product Google Merchant feed](https://apify.com/feedtools-kr/product-feed-validator/examples/google-merchant-center-4-product-demo-validation)
+
 Audit **Shopify** and **WooCommerce** store catalogs from the public feeds every storefront already exposes — no login, no admin API keys, no proxies, no browser.
 
 Give it a list of store URLs (bare domains, homepages, or the folder where WooCommerce is installed). For each store you get:
